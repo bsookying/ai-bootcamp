@@ -1,6 +1,7 @@
 # Directory Update Log
 
 ## 2026-11-27
+* **4-Step Interactive Learning Loop**: Wired the repeatable **Map & Listen (NotebookLM) → Build Together (Antigravity/Claude Code) → Teach It Back → Prove & Port** loop across `README.md`, `AGENTS.md`, `prompts/start-bootcamp.md`, and added dedicated **NotebookLM Drop-In Boxes** to Phases 1, 2, and 3 (`docs/01`, `docs/02`, `docs/03`).
 * **Google AI Studio ($0 On-Ramp)**: Added a dedicated 5-part Google AI Studio callout card to `docs/00b-setup-and-glossary.md`, updated `.env.example` to highlight the free `GEMINI_API_KEY` from `aistudio.google.com/apikey`, and added the `$0` starter tip to Phase 2 (`docs/02-agent-building-roadmap.md`).
 * **YouTube Video Card in Start Here**: Rendered a 1080p animated-waveform video from `Build_AI_Agents_with_a_Terminal_Coach.m4a`, uploaded it to `@learnaiwithhappy` (`https://youtu.be/lAUQLlpouUo`), and embedded a 1-click clickable video card (`assets/start-here-video-cover.png`) right at the top of `README.md`.
 * **Start-Here Voice Overview**: Featured `Build_AI_Agents_with_a_Terminal_Coach.m4a` (`1:47` / `~2 min`) at the very top of `README.md` as the first step before Step 0, added it to the Repository Map, and updated `AGENTS.md` Phase 0 kickoff to check if learners listened to it.

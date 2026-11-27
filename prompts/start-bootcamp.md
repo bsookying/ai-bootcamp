@@ -52,6 +52,16 @@ Pause and explain that in plain English—what is it, why do engineers use it, a
 
 ---
 
+## Jump Into a Specific Phase (Interactive Loop)
+
+After doing that phase's ~10-min **NotebookLM Drop-In**, paste:
+
+```text
+Start Phase [1/2/3] using the 4-Step Interactive Loop in AGENTS.md. Walk me one step at a time with plain-English "why" context and time estimates.
+```
+
+---
+
 ## Prove Mastery: Teach-It-Back Gate & Scorecard
 
 When you finish studying a phase (and listening to your NotebookLM Audio Overview):

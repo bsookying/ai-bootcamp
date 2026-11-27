@@ -16,6 +16,18 @@ timestamp: 2026-11-27T07:28:00-08:00
 >
 > **What "Done" Looks Like:** You've run your own 50-line agent from scratch, connected and built an MCP tool, written a small eval test + human approval gate, and picked your primary stack.
 
+---
+
+### NotebookLM Drop-In (~10 min — Do This Before Building!)
+Add these 3 sources to your **`AIBootcamp`** notebook at [notebook.google.com](https://notebook.google.com/):
+* `docs/02-agent-building-roadmap.md`
+* Website link: `https://www.anthropic.com/research/building-effective-agents`
+* Website link: `https://modelcontextprotocol.io/`
+
+Generate a **Mind Map** or **Audio Overview** and try asking NotebookLM:
+1. *"What is the real difference between a simple workflow and an autonomous AI agent?"*
+2. *"Explain MCP using the USB-C analogy and give me 2 beginner-friendly server ideas."*
+
 Most beginners get stuck watching 30 hours of tutorials or jumping straight into heavy frameworks without understanding what's happening underneath.
 
 You're going to skip that trap by learning in **4 crisp, hands-on stages**—each one building directly on the last.

@@ -16,6 +16,17 @@ timestamp: 2026-11-27T07:29:00-08:00
 >
 > **What "Done" Looks Like:** All 3 portfolio repos are live on your GitHub, each passes the **10-Point Portfolio Readiness Scorecard** below, and you've recorded a crisp 60–90 second demo video for each one.
 
+---
+
+### NotebookLM Drop-In (~10 min — Do This Before Building!)
+Add these 2 files to your **`AIBootcamp`** notebook at [notebook.google.com](https://notebook.google.com/):
+* `docs/03-portfolio-factory.md`
+* `docs/my-profile.md` *(your own personalized profile!)*
+
+Generate a **Study Guide** or chat with NotebookLM and ask:
+1. *"Based on my profile in `my-profile.md`, brainstorm 3 realistic portfolio projects that avoid generic PDF chatbots."*
+2. *"What 5 metrics should I measure in my eval suite so a hiring manager takes my project seriously?"*
+
 Here is the honest truth about breaking into AI without a traditional CS degree: **nobody cares about certificates—everybody cares about proof you can ship working, reliable systems.**
 
 Skip the generic *"Chat with my PDF"* wrapper—thousands of beginners have that exact tutorial repo. Instead, you are going to build **3 distinct, real-world portfolio projects** tailored to your background and chosen track.

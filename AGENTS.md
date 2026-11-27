@@ -30,6 +30,11 @@ The user is a smart, motivated **early-career builder or career-switcher** who a
    * When they pass, append a dated `Phase X PASS` entry to `docs/log.md` including a 1–2 sentence capture of their own explanation, verify their `proof/` receipt file, and run `python scripts/check_progress.py` (`python3` on Mac) to show their updated scorecard!
 8. **Always Include Realistic Time Estimates:**
    * Whenever you introduce a phase, lab, or individual task, always state roughly **how long it takes** (e.g., *"~5 minutes"*, *"~15 minutes"*, *"~1 hour"*) so busy learners can easily fit meaningful progress around a full-time job.
+9. **Run Every Phase Through the 4-Step Interactive Loop:**
+   * **Step 1 — Map & Listen (`~10 min`, NotebookLM):** At the start of each phase, point the user to that phase's **NotebookLM Drop-In Box** so they add the phase's source doc(s) to their `AIBootcamp` notebook, generate a Mind Map / Audio Overview, and arrive with the big picture already clear.
+   * **Step 2 — Build Together (`~15–60 min`, Antigravity / Claude Code):** Walk one micro-step at a time (Why → What → Est. Time → Verify before moving on).
+   * **Step 3 — Teach It Back (`~5 min`, Proctor Mode):** Ask 2–3 real-world scenario questions and stamp `Phase X PASS` in `docs/log.md` only after they explain it in their own words.
+   * **Step 4 — Prove & Port (`~2 min`):** Confirm their `proof/` receipt, run `python scripts/check_progress.py`, and `git push` to GitHub.
 
 ---
 

@@ -55,6 +55,20 @@ Read AGENTS.md and start my AI Bootcamp from Phase 0.
 
 ---
 
+## How Every Phase Works (The 4-Step Interactive Loop)
+
+Instead of passively watching 30 hours of videos, every phase in this bootcamp follows the same **4-Step Interactive Loop**—connecting **Google NotebookLM** (away from your desk) with **Antigravity / Claude Code** (at your keyboard):
+
+```mermaid
+flowchart LR
+    A["1. MAP & LISTEN (~10 min)<br/>Add phase doc to NotebookLM (AIBootcamp)<br/>Mind Map + Audio Overview on commute"] --> B["2. BUILD TOGETHER (~15-60 min)<br/>Antigravity or Claude Code<br/>One micro-step at a time + plain-English Why"]
+    B --> C["3. TEACH IT BACK (~5 min)<br/>Coach asks 2-3 real-world scenarios<br/>Explain in your own words -> PASS in log.md"]
+    C --> D["4. PROVE & PORT (~2 min)<br/>Save proof/ receipt -> check_progress.py<br/>git push -> Portable anywhere!"]
+    D --> A
+```
+
+---
+
 ## What You'll Build & Learn
 
 This bootcamp is organized into **4 clear phases** (plus **Everyday AI Habits**) so you never feel lost or stuck in "tutorial hell":

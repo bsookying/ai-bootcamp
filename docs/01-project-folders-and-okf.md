@@ -18,6 +18,17 @@ timestamp: 2026-11-27T07:57:00-08:00
 
 ---
 
+### NotebookLM Drop-In (~10 min — Do This Before Building!)
+Add these 2 files to your **`AIBootcamp`** notebook at [notebook.google.com](https://notebook.google.com/) (via *Add sources → Upload* or *Copied text*):
+* `docs/00b-setup-and-glossary.md`
+* `docs/01-project-folders-and-okf.md`
+
+Generate a **Mind Map** (or listen to an **Audio Overview** on your commute) and try asking NotebookLM:
+1. *"Explain the difference between Global Rules and Project-Level Rules like I'm brand new."*
+2. *"Why does `.env` stay out of GitHub while `.env.example` gets pushed?"*
+
+---
+
 ## Pillar 1: Why Organizing Project Folders Matters
 
 ### The Problem Most Beginners Hit
