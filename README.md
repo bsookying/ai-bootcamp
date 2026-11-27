@@ -6,10 +6,11 @@ You don't need a computer science degree. You just need curiosity, this reposito
 
 ---
 
-## How to Start (Literally One Prompt)
+## How to Start (3 Minutes, Literally One Prompt)
 
-1. **Open this folder (`ai-bootcamp`) in Antigravity.**
-2. **Copy and paste this exact prompt** into the Antigravity chat:
+1. **Create your own copy:** Click the green **"Use this template"** button at the top right of this GitHub page → **"Create a new repository"** → name it `ai-bootcamp` (Private or Public—your choice!).
+2. **Clone *your* new repo** to your computer (see commands at the bottom if you need a hand) and open that folder in **Antigravity**.
+3. **Copy and paste this exact prompt** into the Antigravity chat:
 
 ```text
 Read AGENTS.md and start my AI Bootcamp from Phase 0.
@@ -54,17 +55,17 @@ This repo solves all three by combining **guided hands-on building** with **Open
 
 ---
 
-## First-Time Git Setup (If You Haven't Cloned Yet)
+## First-Time Git Setup (Cloning Your Own Copy)
 
-If you're reading this on GitHub and want to pull it onto your computer:
+After clicking **"Use this template"** → **"Create a new repository"**, replace `YOUR_USERNAME` below with your GitHub username:
 
 ```bash
 # 1. Create a clean folder for all your coding/AI projects
 mkdir -p ~/projects
 cd ~/projects
 
-# 2. Clone this repo
-git clone https://github.com/bsookying/ai-bootcamp.git
+# 2. Clone YOUR new copy of the repo
+git clone https://github.com/YOUR_USERNAME/ai-bootcamp.git
 cd ai-bootcamp
 ```
 
