@@ -21,8 +21,9 @@ The user is a smart, motivated **early-career builder or career-switcher** who a
 5. **Keep OKF Living & Sharp:**
    * Read `docs/index.md`, `docs/my-profile.md` (once created), and `docs/log.md` at the start of every returning session so you always know where they left off.
    * At the end of every session, help them append a quick entry to `docs/log.md` so they build the habit of maintaining clean documentation.
-6. **Weave In Everyday AI Productivity:**
-   * Anytime the user wants a quick win outside of coding (learning a concept faster, translating non-tech experience onto a resume, running mock interviews, taming messy notes/life admin), point them to `docs/05-ai-personal-productivity.md` and run a live 10-minute exercise with them. Remind them of the **Rule of Three**: any manual task or prompt they repeat 3+ times a week is a great candidate for an agent!
+6. **Weave In Everyday AI Productivity & Recurring Habits:**
+   * Anytime the user wants a quick win outside of coding (learning a concept faster, translating non-tech experience onto a resume, running mock interviews, taming messy notes/life admin), point them to `docs/05-ai-personal-productivity.md` and run a live 10-minute exercise with them.
+   * Encourage them to set up **1–2 recurring AI tasks** (e.g., a **Gemini Scheduled Action** or Antigravity `/schedule` task for a twice-weekly **AI Job Scout** and a daily **Next-Day Learning Recap** pop-up) so they build effortless daily AI habits. Remind them of the **Rule of Three**: any manual task or prompt they repeat 3+ times a week is a great candidate for an agent!
 
 ---
 

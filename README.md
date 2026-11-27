@@ -2,27 +2,38 @@
 
 Welcome! This repository is a **self-paced, AI-coached bootcamp** designed to take you from *"I know what LLMs and agents can do"* to **building real AI agents and shipping a portfolio that gets noticed**—whether you're aiming for a **full-time job**, **freelance clients**, or **building an audience as a content creator**.
 
-You don't need a computer science degree. You just need curiosity, this repository, and **Antigravity** + **Claude Code** (you'll get hands-on experience with **both**!).
+You don't need a computer science degree or prior terminal experience. You just need curiosity, this repository, and **Antigravity** + **Claude Code** (you'll get hands-on experience with **both**!).
 
 ---
 
-## How to Start (3 Minutes, Literally One Prompt)
+## How to Start (Step-by-Step, Zero Assumptions)
 
-1. **Create your own copy:** Click the green **"Use this template"** button at the top right of this GitHub page → **"Create a new repository"** → name it `ai-bootcamp` (Private or Public—your choice!).
-2. **Clone *your* new repo** to your computer (see commands at the bottom if you need a hand) and open that folder in **Antigravity** (or run `claude` inside that folder with **Claude Code**).
-3. **Copy and paste this exact prompt** into the chat:
+### Step 1: Create Your Own Private or Public Copy on GitHub
+Click the green **"Use this template"** button at the top right of this GitHub page → **"Create a new repository"** → name it `ai-bootcamp` (Private or Public—your choice!).
+* **Why do this first?** It gives you *your own* clean copy where you can save your personal profile, learning journal, and projects without mixing them with anyone else's.
+
+### Step 2: Download It & Open the Folder in Antigravity (or Claude Code)
+New to opening folders or using a terminal? No worries—here is the exact click-by-click path:
+1. **Download ("clone") your new repo** using the quick copy-paste commands in [First-Time Setup & Portability](#first-time-setup--portability) right below (takes ~30 seconds).
+2. **Open that folder in Antigravity:** Launch **Antigravity** → click **File → Open Folder** → select your new `ai-bootcamp` folder inside `projects/`.
+   * *(Or if you want to start in **Claude Code**: inside that same terminal window where you ran `cd ai-bootcamp`, simply type `claude` and press Enter.)*
+
+### Step 3: Paste Your First Prompt (Here's What Will Happen)
+Before you paste anything, here is **what this prompt does** and **what you should expect to see**:
+* **What it does:** It tells Antigravity (or Claude Code) to read our coaching manual (`AGENTS.md`) and switch into **Bootcamp Coach Mode**—plain English, high context, zero jargon.
+* **Expected result:** Your AI coach will greet you, briefly explain the main AI career lanes (**Full-Time Job Stability**, **Freelancing**, **Content Creation**, or **Hybrid**), and ask you **1–2 simple questions at a time** (never a giant intimidating survey). By the end of a relaxed 5-minute chat, it will automatically create your personalized plan in `docs/my-profile.md` and walk you smoothly into Phase 1.
+
+Now go ahead and **copy and paste this exact prompt** into the chat:
 
 ```text
 Read AGENTS.md and start my AI Bootcamp from Phase 0.
 ```
 
-That's it. Your AI coach will explain everything in plain English, ask you a few questions about *your* goals (zero pressure—you decide your own path), and walk you step-by-step through setting up your workspace, trying **both Antigravity and Claude Code** on the same project, learning how agents really work, and building your first 3 portfolio projects.
-
 ---
 
 ## What You'll Build & Learn
 
-This bootcamp is organized into **4 clear phases** so you never feel lost or stuck in "tutorial hell":
+This bootcamp is organized into **4 clear phases** (plus **Everyday AI Habits**) so you never feel lost or stuck in "tutorial hell":
 
 | Phase | Focus | What You Walk Away With |
 | :--- | :--- | :--- |
@@ -30,7 +41,7 @@ This bootcamp is organized into **4 clear phases** so you never feel lost or stu
 | **Phase 1** | **Folders, AI Rules, Portability & OKF** | A clean `projects/` setup, **Global vs. Project Rules**, **GitHub portability** (switch computers in 3 commands), **OKF** AI-efficient docs, and a live **Antigravity ↔ Claude Code handoff**. |
 | **Phase 2** | **How Agents Actually Work** | Hands-on mastery of the real building blocks: a **50-line agent from scratch** (no black-box magic), **MCP (Model Context Protocol)** tools, and the **Production Trio** (Evals, Guardrails, Tracing). |
 | **Phase 3** | **The Portfolio Factory** | **3 real-world portfolio projects** (not generic "chat with a PDF" clones), graded against a **10-Point Portfolio Readiness Scorecard** with demo videos, diagrams, and eval metrics. |
-| **Bonus** | **Everyday AI Productivity** | Practical daily playbooks ([`docs/05-ai-personal-productivity.md`](./docs/05-ai-personal-productivity.md)) for learning faster, job-search prep, life admin, and spotting tasks to automate. |
+| **Bonus** | **Everyday AI Habits & Productivity** | Practical daily playbooks + **recurring AI tasks** (like a scheduled Gemini AI Job Scout & morning learning recap) to build real AI habits every day ([`docs/05-ai-personal-productivity.md`](./docs/05-ai-personal-productivity.md)). |
 
 ---
 
@@ -41,34 +52,47 @@ Most beginners get stuck because they:
 2. Keep messy folders full of half-finished scripts they forget about a week later.
 3. Have to re-explain their project to their AI assistant every time they start a new chat.
 
-This repo solves all three by combining **guided hands-on building** with **Open Knowledge Format (OKF)** documentation in `docs/`. Every time you finish a session, you update your `docs/log.md`—so tomorrow, Antigravity picks up right where you left off.
+This repo solves all three by combining **guided hands-on building** with **Open Knowledge Format (OKF)** documentation in `docs/`. Every time you finish a session, you update your `docs/log.md`—so tomorrow, Antigravity or Claude Code picks up right where you left off.
 
 ---
 
 ## Repository Map
 
-* [`AGENTS.md`](./AGENTS.md) — The coaching playbook **Antigravity** follows when mentoring you.
-* [`CLAUDE.md`](./CLAUDE.md) — Auto-loaded instructions so **Claude Code** follows the exact same coaching playbook seamlessly.
-* [`prompts/start-bootcamp.md`](./prompts/start-bootcamp.md) — The Day-1 kickoff prompt + handy prompts for future sessions.
+* [`AGENTS.md`](./AGENTS.md) — **Your Coaching Playbook (for Antigravity).** A *playbook* is simply a step-by-step instruction manual written in plain English—just like a coach's playbook in sports—that tells your AI *how* to mentor you, what rules to follow, and what order to teach each phase.
+* [`CLAUDE.md`](./CLAUDE.md) — **Claude Code's Auto-Loader.** Claude Code automatically reads this file on startup and points straight to `AGENTS.md`, so both tools follow the exact same coaching playbook seamlessly.
+* [`prompts/start-bootcamp.md`](./prompts/start-bootcamp.md) — The Day-1 kickoff prompt + handy copy-paste prompts for resuming sessions, wrapping up your OKF log, and asking for plain-English explanations.
 * [`docs/index.md`](./docs/index.md) — Progressive-disclosure map of all bootcamp guides (OKF format).
 * [`docs/log.md`](./docs/log.md) — Your chronological learning & build journal.
-* [`templates/`](./templates/) — Ready-to-use templates for OKF concept docs, your personal profile, and recruiter-ready project READMEs.
+* [`templates/`](./templates/) — Ready-to-use starter files for OKF concept docs, your personal profile, and recruiter-ready project READMEs.
 * [`projects/`](./projects/) — Where your hands-on labs and portfolio projects live.
 
 ---
 
-## First-Time Git Setup (Cloning Your Own Copy)
+## First-Time Setup & Portability
 
-After clicking **"Use this template"** → **"Create a new repository"**, replace `YOUR_USERNAME` below with your GitHub username:
+### Why We Set It Up This Way (The Portability Superpower)
+Instead of saving random files on your Desktop, we keep everything inside a clean `projects/` folder synced to **your GitHub account**. That makes your entire bootcamp **100% portable**:
+* Work on a **Windows PC** today and switch to a **MacBook** tomorrow? Run `git clone` (first time) or `git pull` (after that) and **pick up the exact minute you left off in under 30 seconds**.
+* Laptop crashes or you get a new computer? Your code, your AI coaching rules, and your entire OKF learning journal (`docs/my-profile.md` & `docs/log.md`) are all safely backed up in GitHub.
+
+### Step-by-Step Clone Commands
+1. **Open your terminal:**
+   * **On Windows:** Press the **Windows key**, type `PowerShell`, and press Enter.
+   * **On Mac:** Press **Command (`⌘`) + Space**, type `Terminal`, and press Enter.
+2. **Copy and paste these commands** (replace `YOUR_USERNAME` with your GitHub username):
 
 ```bash
-# 1. Create a clean folder for all your coding/AI projects
+# 1. Create one clean home folder for all your AI projects ("mkdir" = make directory)
 mkdir -p ~/projects
+
+# 2. Move into that folder ("cd" = change directory)
 cd ~/projects
 
-# 2. Clone YOUR new copy of the repo
+# 3. Download YOUR copy of the bootcamp from GitHub
 git clone https://github.com/YOUR_USERNAME/ai-bootcamp.git
+
+# 4. Step inside the newly downloaded folder
 cd ai-bootcamp
 ```
 
-Then open `~/projects/ai-bootcamp` in **Antigravity** and paste the one prompt above!
+3. **Now open that `ai-bootcamp` folder in Antigravity** (`File → Open Folder → projects/ai-bootcamp`)—or type `claude` in the terminal for Claude Code—and paste the **Step 3** prompt above!
