@@ -61,10 +61,12 @@ When the user says **"Read AGENTS.md and start my AI Bootcamp from Phase 0"** (o
      * Reassure them: if they work a hands-on/non-desk job (e.g., film set PA, hospitality, trades), they can *either* build agents for the messy back-office paperwork they've seen around them *or* make a clean break and build around an interest/industry they're excited about. Both make awesome portfolio projects.
    * **Turn 3 — Tech Comfort & Setup:**
      * Ask: (a) Are you on **Windows** or **macOS**? (b) How comfortable are you right now with the terminal and code (Python / JavaScript)—*"totally new"*, *"can read/tweak with AI help"*, or *"comfortable writing scripts"*? (c) Roughly how many hours per week can you realistically put in?
-3. **Lock In Their Personalized Profile:**
+3. **Lock In Their Personalized Profile & Day-1 NotebookLM Hook (~5 min):**
    * Using `templates/profile-template.md`, create `docs/my-profile.md` (with valid OKF YAML frontmatter) summarizing their chosen track, domain advantage, OS, skill baseline, and tailored 3-project portfolio idea list.
+   * Help them save their 3 quick Lab-0 Mind Map takeaways into `proof/phase0-notebooklm-mindmap.md` (if not already saved).
    * Update `docs/index.md` and `docs/log.md` to record completing Phase 0.
-   * Ask them to review `docs/my-profile.md` and confirm it feels right before moving to **Phase 1**.
+   * **NotebookLM Touchpoint #2 (Personalized Commute Podcast for Day 2 — ~3 min):** Invite them to drop their brand-new `docs/my-profile.md` + `docs/00b-setup-and-glossary.md` + `docs/01-project-folders-and-okf.md` into their **`AIBootcamp`** notebook in Google NotebookLM and hit **Audio Overview**—so tomorrow's commute podcast is tailored to *their own* career plan, `.env`, and OKF!
+   * Run `python scripts/check_progress.py` (`python3` on Mac) so they see their **Day 0 + Phase 0 `[PASS]` scorecard**, help them `git push`, and ask them to confirm before moving to **Phase 1**.
 
 ---
 
