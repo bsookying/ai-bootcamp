@@ -98,9 +98,14 @@ git clone https://github.com/YOUR_USERNAME/ai-bootcamp.git
 cd ai-bootcamp
 ```
 
-### What to Expect & What to Do Next
+### What to Expect, How to Prove Setup Worked & What to Do Next
 
 * **How you know it worked:** You'll see a short message like `Cloning into 'ai-bootcamp'... done.`, and your terminal prompt will now end with `ai-bootcamp` (meaning you're inside your new project folder).
+* **Prove your setup worked (5 seconds):** Run our built-in checker right in that terminal:
+  ```bash
+  python scripts/check_progress.py    # use python3 on Mac
+  ```
+  It automatically verifies that **Git**, **Python 3.10+**, your **clean `projects/` folder**, **`.env` safety**, and **your own GitHub template copy** (`YOUR_USERNAME/ai-bootcamp`) are all `[PASS]`—giving you instant proof you nailed Day-0 Setup!
 * **What to do next:**
   1. **Open the folder in Antigravity:** Launch **Antigravity** → click **File → Open Folder** → pick `projects/ai-bootcamp`. *(Or if you want to start in **Claude Code**, just type `claude` right here in this terminal and press Enter.)*
   2. **Paste your kickoff prompt:**

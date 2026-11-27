@@ -71,6 +71,49 @@ def log_contains(pattern: str) -> bool:
     return bool(re.search(pattern, text, re.IGNORECASE))
 
 
+def check_day_0_setup() -> list[tuple[bool, str, str]]:
+    """Verify the learner cloned their own template copy and has Python 3.10+ + Git working."""
+    py_ok = sys.version_info >= (3, 10)
+    py_ver = f"{sys.version_info.major}.{sys.version_info.minor}.{sys.version_info.micro}"
+
+    remote_url = ""
+    git_ok = False
+    try:
+        res = subprocess.run(
+            ["git", "remote", "get-url", "origin"],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            timeout=5,
+        )
+        if res.returncode == 0:
+            git_ok = True
+            remote_url = res.stdout.strip()
+    except Exception:
+        pass
+
+    own_copy = bool(remote_url) and "bsookying/ai-bootcamp" not in remote_url.lower()
+    in_projects_dir = ROOT.parent.name.lower() in {"projects", "repos"}
+
+    return [
+        (
+            git_ok and py_ok,
+            f"Git & Python 3.10+ working locally (Python {py_ver})",
+            "Install Git and Python 3.10+ (see docs/00b-setup-and-glossary.md).",
+        ),
+        (
+            own_copy,
+            f"Cloned your own copy from 'Use this template' ({remote_url or 'no origin remote'})",
+            "Click 'Use this template' on GitHub so origin points to YOUR_USERNAME/ai-bootcamp (not bsookying/ai-bootcamp).",
+        ),
+        (
+            in_projects_dir,
+            f"Stored inside a clean projects/ folder ({ROOT.parent.name}/{ROOT.name})",
+            "Move this repo into ~/projects/ai-bootcamp (Mac) or C:\\Users\\<you>\\projects\\ai-bootcamp (Windows).",
+        ),
+    ]
+
+
 def check_phase_0() -> list[tuple[bool, str, str]]:
     profile = ROOT / "docs" / "my-profile.md"
     exists = profile.is_file()
@@ -205,6 +248,7 @@ def main() -> int:
     print(f"  {sec_icon} {sec_msg}")
 
     sections = [
+        ("Day 0: First-Time Setup & Portability", check_day_0_setup()),
         ("Phase 0: Career Track & Profile", check_phase_0()),
         ("Phase 1: Folders, OKF, NotebookLM & Two-Tool Handoff", check_phase_1()),
         ("Phase 2: First Agent, MCP & Production Trio", check_phase_2()),
