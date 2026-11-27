@@ -1,11 +1,5 @@
 # AI Agent Builder Bootcamp
 
-Welcome! This repository is a **self-paced, AI-coached bootcamp** designed to take you from *"I know what LLMs and agents can do"* to **building real AI agents and shipping a portfolio that gets noticed**—whether you're aiming for a **full-time job**, **freelance clients**, or **building an audience as a content creator**.
-
-You don't need a computer science degree or prior terminal experience. You just need curiosity, this repository, and **Antigravity** + **Claude Code** (you'll get hands-on experience with **both**!).
-
----
-
 ## Start Here (~2 min): Listen to the Voice Overview First
 
 Before reading or clicking anything else, hit play on our **1-minute 47-second Voice Overview** to hear the big picture in plain English:
@@ -13,6 +7,12 @@ Before reading or clicking anything else, hit play on our **1-minute 47-second V
 * **Audio File:** [`Build_AI_Agents_with_a_Terminal_Coach.m4a`](./Build_AI_Agents_with_a_Terminal_Coach.m4a) *(~2 min)*
 * **How to play on GitHub:** Click the link above → click **View raw** (or the **Download** icon at top right) to play it right in your browser or on your phone.
 * **Why start here?** In under 2 minutes, you'll hear exactly what this bootcamp is, why it's built around a personal AI coach, and how it helps you go from curious beginner to shipping real AI agents.
+
+---
+
+Welcome! This repository is a **self-paced, AI-coached bootcamp** designed to take you from *"I know what LLMs and agents can do"* to **building real AI agents and shipping a portfolio that gets noticed**—whether you're aiming for a **full-time job**, **freelance clients**, or **building an audience as a content creator**.
+
+You don't need a computer science degree or prior terminal experience. You just need curiosity, this repository, and **Antigravity** + **Claude Code** (you'll get hands-on experience with **both**!).
 
 ---
 
