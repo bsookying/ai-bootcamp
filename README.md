@@ -30,6 +30,7 @@ This bootcamp is organized into **4 clear phases** so you never feel lost or stu
 | **Phase 1** | **Project Folders & OKF** | A clean, pro-level folder structure and your own **Open Knowledge Format (OKF)** documentation system—giving both you and Antigravity instant, structured memory across sessions. |
 | **Phase 2** | **How Agents Actually Work** | Hands-on mastery of the real building blocks: a **50-line agent from scratch** (no black-box magic), **MCP (Model Context Protocol)** tools, and the **Production Trio** (Evals, Guardrails, Tracing). |
 | **Phase 3** | **The Portfolio Factory** | **3 real-world portfolio projects** (not generic "chat with a PDF" clones), each packaged with an architecture diagram, eval scorecard, and a 60–90 second demo video. |
+| **Bonus** | **Everyday AI Productivity** | Practical daily playbooks ([`docs/05-ai-personal-productivity.md`](./docs/05-ai-personal-productivity.md)) for learning faster, job-search prep, life admin, and spotting tasks to automate. |
 
 ---
 

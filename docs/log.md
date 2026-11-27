@@ -1,6 +1,7 @@
 # Directory Update Log
 
 ## 2026-11-27
+* **Productivity Playbook**: Added `docs/05-ai-personal-productivity.md` (3-part prompting formula, 6 copy-paste daily playbooks including career-switch resume/interview prep, safety hygiene, and the "Rule of Three" bridge to agent building) and wired it into `docs/index.md`, `README.md`, and `AGENTS.md`.
 * **Multi-Tool Parity**: Added `CLAUDE.md` and updated `README.md`, `AGENTS.md`, `docs/01-project-folders-and-okf.md`, and `prompts/start-bootcamp.md` so learners try **both Antigravity and Claude Code** and experience seamless OKF handoffs across two different AI coding agents.
 * **Refinement**: Tuned Phase 0 (`docs/00-career-tracks.md`) and `AGENTS.md` specifically for early-career builders and hands-on/non-tech career-switchers (realistic entry-level AI titles, zero desk-job assumptions, and concrete examples for both insider back-office workflows and clean-break projects).
 * **Template**: Enabled GitHub Template Repository setting and updated `README.md` with "Use this template" onboarding instructions.
