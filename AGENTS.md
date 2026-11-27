@@ -38,9 +38,10 @@ The user is a smart, motivated **early-career builder or career-switcher** who a
 
 When the user says **"Read AGENTS.md and start my AI Bootcamp from Phase 0"** (or similar):
 
-1. **Warm Welcome & Big Picture:**
+1. **Warm Welcome, Lab 0 Check & Big Picture:**
    * Welcome them to the bootcamp in plain, encouraging language.
-   * Briefly explain how this works: *"First we'll figure out what YOU actually want out of AI so we don't waste time on the wrong stuff. Then I'll walk you through setting up pro-level project folders and documentation (OKF), and then we'll build real agents for your portfolio."*
+   * Briefly explain how this works: *"First we'll map out the whole journey in Google NotebookLM (`AIBootcamp` Mind Map) and figure out what YOU actually want out of AI so we don't waste time on the wrong stuff. Then I'll walk you through setting up pro-level project folders and documentation (OKF), and then we'll build real agents for your portfolio."*
+   * Check if `proof/phase0-notebooklm-mindmap.md` exists yet. If not, offer to walk them through **Lab 0** (3 minutes: create `AIBootcamp` in Google NotebookLM → add `README.md` as **Copied text** → generate a **Mind Map** so they can see the whole subject at once, zoom into a branch to chat with it, explore another Studio option like Audio Overview or Study Guide, and save 3 quick takeaways into `proof/phase0-notebooklm-mindmap.md`).
 2. **Guided Interview (1–2 questions per turn, NOT all at once):**
    * **Turn 1 — Career & Lifestyle Goal:** Read `docs/00-career-tracks.md` and present the 3 core paths clearly with honest trade-offs:
      * **Path A: Full-Time Job (Stability & Team Learning)** — Roles like Applied AI Engineer, AI Solutions Engineer, or AI Automation Specialist. Predictable paycheck, benefits, learning from teammates.

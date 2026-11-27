@@ -16,23 +16,27 @@ timestamp: 2026-11-27T08:17:00-08:00
 
 ---
 
-## Part 1: Your Study Superpower — Google NotebookLM
+## Part 1: Your Study Superpower — Google NotebookLM (Lab 0)
 
 ### What Is Google NotebookLM?
 Think of **Google NotebookLM** (`notebooklm.google.com`, free with a Google account) as a **personal AI tutor grounded strictly in the sources *you* give it**—so it doesn't ramble off-topic or hallucinate random internet noise.
 
-Even better: because all of our bootcamp guides in `docs/` are clean Markdown (OKF), you can upload them straight into NotebookLM!
+### Lab 0: Build Your `AIBootcamp` Mind Map (3 Minutes)
+1. Go to [notebooklm.google.com](https://notebooklm.google.com/) and click **Create new** → name your notebook **`AIBootcamp`**.
+2. Open this repo's **`README.md`** on GitHub, copy all of its text (click **Raw** → `Ctrl+A`/`Cmd+A` → `Ctrl+C`/`Cmd+C`), then go back to NotebookLM → **Add sources** → **Copied text** → paste and click **Insert**.
+3. Click **Mind Map** in NotebookLM's Studio panel.
+   * **Why start with a Mind Map?** A Mind Map is one of the fastest ways to learn a brand-new subject because it shows you the **entire landscape at once**—where you're starting, where you're going, and how every piece fits together. Better yet, you can **click any node to zoom in** and immediately start chatting with NotebookLM about that exact topic!
+4. **Explore the Other Studio Tools:** Try at least one other option right next to Mind Map:
+   * **Audio Overview (Podcast Mode):** Generates a ~10-minute two-host podcast breaking down your sources—awesome for commutes, walks, or between shifts!
+   * **Study Guide / Briefing Doc:** Summarizes key concepts and creates quick self-test questions.
+   * **Grounded Q&A Chat:** Ask *"Explain Phase 1 and OKF like I'm brand new"* and get answers cited straight to your sources.
+5. **Grow Your Notebook as You Progress:** As you reach Phase 1 and Phase 2, add `docs/00b-setup-and-glossary.md`, `docs/01-project-folders-and-okf.md`, `docs/02-agent-building-roadmap.md`, Anthropic's *"Building Effective Agents"* (`https://www.anthropic.com/research/building-effective-agents`), and `https://modelcontextprotocol.io/` as extra sources inside **`AIBootcamp`**.
 
-### 3-Minute Setup
-1. Go to [notebooklm.google.com](https://notebooklm.google.com/) and click **New Notebook** → name it **`AI Agent Bootcamp`**.
-2. Click **Add Sources** and upload:
-   * Your bootcamp guides from `docs/` (`00b-setup-and-glossary.md`, `01-project-folders-and-okf.md`, `02-agent-building-roadmap.md`, `03-portfolio-factory.md`)
-   * Link to Anthropic's *"Building Effective Agents"*: `https://www.anthropic.com/research/building-effective-agents`
-   * Link to Model Context Protocol docs: `https://modelcontextprotocol.io/`
-3. Use its **3 killer features** to master every topic fast:
-   * **Audio Overview (Podcast Mode):** Generates a 10-minute two-host audio conversation breaking down your uploaded docs. Listen while commuting, walking, cooking, or between shifts!
-   * **Mind Map & Study Guide:** Visually shows how concepts connect (e.g., how `.env` → APIs → Agent Loop → MCP → Evals fit together).
-   * **Grounded Q&A:** Ask *"Explain MCP vs. a normal API like I'm brand new"* and get answers cited directly to your sources.
+### Lab 0 Proof (Save Your Takeaways!)
+Create `proof/phase0-notebooklm-mindmap.md` and jot down 3 quick bullets in your own words:
+1. Which **Mind Map branch** you zoomed into and chatted with.
+2. **One "aha!" takeaway** about how the bootcamp phases connect.
+3. Which **other NotebookLM Studio option** you explored (e.g., Audio Overview, Study Guide, Q&A) and how you plan to use it.
 
 ---
 

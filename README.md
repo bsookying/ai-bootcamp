@@ -8,6 +8,18 @@ You don't need a computer science degree or prior terminal experience. You just 
 
 ## How to Start (Step-by-Step, Zero Assumptions)
 
+### Step 0 (Warm-Up Lab — 3 Minutes, Zero Code!): Map the Bootcamp in Google NotebookLM
+Before you even touch a terminal, let's build your **visual big-picture map** using **Google NotebookLM** (free with any Google account):
+
+1. Go to [notebooklm.google.com](https://notebooklm.google.com/) and click **Create new** → name your notebook **`AIBootcamp`**.
+2. Copy **all the text from this `README.md`** page (tip: click the **`Raw`** button near the top right of this file on GitHub, press `Ctrl+A` / `Cmd+A` to select all, and `Ctrl+C` / `Cmd+C` to copy).
+3. Back in NotebookLM, click **Add sources** → choose **Copied text** → paste everything in and click **Insert**.
+4. In NotebookLM's **Studio** panel, click **Mind Map**.
+   * **Why a Mind Map first?** When you're learning something brand new, staring at a wall of text can feel overwhelming. A Mind Map lets your brain see the **entire journey at once**—where you're starting, where you're going, and how every phase connects. Even better: you can **click any branch to zoom in** and immediately chat with NotebookLM about just that topic!
+5. **Explore & Prove It (Lab 0 Exercise):** Click one Mind Map branch that sparks your curiosity, chat with it for 60 seconds, and try at least one other Studio option (like **Audio Overview** podcast mode or **Study Guide**). Once you clone your repo in Step 2 below, you'll drop 3 quick bullets on what you discovered into `proof/phase0-notebooklm-mindmap.md` to earn your first verified `[PASS]`!
+
+---
+
 ### Step 1: Create Your Own Private or Public Copy on GitHub
 Click the green **"Use this template"** button at the top right of this GitHub page → **"Create a new repository"** → name it `ai-bootcamp` (Private or Public—your choice!).
 * **Why do this first?** It gives you *your own* clean copy where you can save your personal profile, learning journal, and projects without mixing them with anyone else's.

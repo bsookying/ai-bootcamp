@@ -119,7 +119,18 @@ def check_phase_0() -> list[tuple[bool, str, str]]:
     exists = profile.is_file()
     valid_okf = has_valid_okf_frontmatter(profile)
     filled = exists and not contains_template_placeholders(profile)
+    nb_lab0 = ROOT / "proof" / "phase0-notebooklm-mindmap.md"
+    nb_legacy = ROOT / "proof" / "phase1-notebooklm-notes.md"
+    nb_ok = any(
+        p.is_file() and len(p.read_text(encoding="utf-8", errors="ignore").strip()) >= 40
+        for p in (nb_lab0, nb_legacy)
+    )
     return [
+        (
+            nb_ok,
+            "Lab 0: proof/phase0-notebooklm-mindmap.md has your AIBootcamp Mind Map & Studio takeaways",
+            "Create your 'AIBootcamp' notebook in Google NotebookLM, generate a Mind Map from README.md, explore Studio options, and save 3 bullets in proof/phase0-notebooklm-mindmap.md.",
+        ),
         (
             exists and valid_okf,
             "docs/my-profile.md exists with valid OKF frontmatter (`type:`)",
@@ -136,7 +147,6 @@ def check_phase_0() -> list[tuple[bool, str, str]]:
 def check_phase_1() -> list[tuple[bool, str, str]]:
     idea = ROOT / "docs" / "my-first-agent-idea.md"
     index_path = ROOT / "docs" / "index.md"
-    nb_notes = ROOT / "proof" / "phase1-notebooklm-notes.md"
 
     idea_ok = has_valid_okf_frontmatter(idea)
     linked = False
@@ -144,7 +154,6 @@ def check_phase_1() -> list[tuple[bool, str, str]]:
         linked = "my-first-agent-idea.md" in index_path.read_text(
             encoding="utf-8", errors="ignore"
         )
-    nb_ok = nb_notes.is_file() and len(nb_notes.read_text(encoding="utf-8", errors="ignore").strip()) >= 40
     pass_gate = log_contains(r"Phase\s*1\s*PASS")
 
     return [
@@ -157,11 +166,6 @@ def check_phase_1() -> list[tuple[bool, str, str]]:
             linked,
             "docs/my-first-agent-idea.md is registered in docs/index.md",
             "Add a link to my-first-agent-idea.md inside docs/index.md.",
-        ),
-        (
-            nb_ok,
-            "proof/phase1-notebooklm-notes.md has your NotebookLM study takeaways",
-            "Upload docs/ into Google NotebookLM, listen/study, and jot 3 takeaways in proof/phase1-notebooklm-notes.md.",
         ),
         (
             pass_gate,
