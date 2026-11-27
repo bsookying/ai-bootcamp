@@ -1,6 +1,7 @@
 # Directory Update Log
 
 ## 2026-11-27
+* **Start-Here Voice Overview**: Featured `Build_AI_Agents_with_a_Terminal_Coach.m4a` (`1:47` / `~2 min`) at the very top of `README.md` as the first step before Step 0, added it to the Repository Map, and updated `AGENTS.md` Phase 0 kickoff to check if learners listened to it.
 * **Time Estimates Everywhere**: Added realistic time estimates (`~X min` / `~X hrs`) to every step in `README.md` (including an `Est. Time` column in the Phase Table), every phase header box (`docs/00`–`06`), Phase 1's step-by-step checklist, and Coaching Rule #8 in `AGENTS.md` so busy learners can easily fit progress around a full-time job.
 * **Lab 0 NotebookLM Mind Map Kickoff**: Added Step 0 / Lab 0 right at the start of `README.md`, `docs/06-notebooklm-and-proof-of-work.md`, `AGENTS.md`, `proof/README.md`, and `scripts/check_progress.py` (create `AIBootcamp` notebook in Google NotebookLM → paste `README.md` as Copied Text → generate a Mind Map to see the full journey & zoom-chat on any topic → explore other Studio tools → save 3-bullet proof in `proof/phase0-notebooklm-mindmap.md`).
 * **NotebookLM & Proof-of-Work System**: Added `docs/06-notebooklm-and-proof-of-work.md` (Google NotebookLM Audio Overview & Study Guide workflow + 3-layer Proof-of-Work system), `proof/README.md`, and stdlib-only `scripts/check_progress.py` automated progress & `.env`-safety verifier; wired the Teach-It-Back Gate into `AGENTS.md`, `prompts/start-bootcamp.md`, `docs/index.md`, and `README.md`.

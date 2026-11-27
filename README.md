@@ -6,6 +6,16 @@ You don't need a computer science degree or prior terminal experience. You just 
 
 ---
 
+## Start Here (~2 min): Listen to the Voice Overview First
+
+Before reading or clicking anything else, hit play on our **1-minute 47-second Voice Overview** to hear the big picture in plain English:
+
+* **Audio File:** [`Build_AI_Agents_with_a_Terminal_Coach.m4a`](./Build_AI_Agents_with_a_Terminal_Coach.m4a) *(~2 min)*
+* **How to play on GitHub:** Click the link above → click **View raw** (or the **Download** icon at top right) to play it right in your browser or on your phone.
+* **Why start here?** In under 2 minutes, you'll hear exactly what this bootcamp is, why it's built around a personal AI coach, and how it helps you go from curious beginner to shipping real AI agents.
+
+---
+
 ## How to Start (Step-by-Step, Zero Assumptions)
 
 ### Step 0 (Warm-Up Lab — ~5 min, Zero Code!): Map the Bootcamp in Google NotebookLM
@@ -71,6 +81,7 @@ This repo solves all three by combining **guided hands-on building** with **Open
 
 ## Repository Map
 
+* [`Build_AI_Agents_with_a_Terminal_Coach.m4a`](./Build_AI_Agents_with_a_Terminal_Coach.m4a) — **Start Here Voice Overview (~2 min):** A quick, plain-English audio walkthrough of what you'll build in this bootcamp.
 * [`AGENTS.md`](./AGENTS.md) — **Your Coaching Playbook (for Antigravity).** A *playbook* is simply a step-by-step instruction manual written in plain English—just like a coach's playbook in sports—that tells your AI *how* to mentor you, what rules to follow, and what order to teach each phase.
 * [`CLAUDE.md`](./CLAUDE.md) — **Claude Code's Auto-Loader.** Claude Code automatically reads this file on startup and points straight to `AGENTS.md`, so both tools follow the exact same coaching playbook seamlessly.
 * [`prompts/start-bootcamp.md`](./prompts/start-bootcamp.md) — The Day-1 kickoff prompt + handy copy-paste prompts for resuming sessions, wrapping up your OKF log, and asking for plain-English explanations.

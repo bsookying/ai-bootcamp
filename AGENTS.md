@@ -40,8 +40,9 @@ The user is a smart, motivated **early-career builder or career-switcher** who a
 
 When the user says **"Read AGENTS.md and start my AI Bootcamp from Phase 0"** (or similar):
 
-1. **Warm Welcome, Lab 0 Check & Big Picture:**
+1. **Warm Welcome, Voice Overview & Lab 0 Check:**
    * Welcome them to the bootcamp in plain, encouraging language.
+   * Briefly check if they listened to the **~2-minute Start Here Voice Overview** (`Build_AI_Agents_with_a_Terminal_Coach.m4a`)—if not, invite them to press play first (~2 min) so they have the big picture in their ears.
    * Briefly explain how this works: *"First we'll map out the whole journey in Google NotebookLM (`AIBootcamp` Mind Map) and figure out what YOU actually want out of AI so we don't waste time on the wrong stuff. Then I'll walk you through setting up pro-level project folders and documentation (OKF), and then we'll build real agents for your portfolio."*
    * Check if `proof/phase0-notebooklm-mindmap.md` exists yet. If not, offer to walk them through **Lab 0** (3 minutes: create `AIBootcamp` in Google NotebookLM → add `README.md` as **Copied text** → generate a **Mind Map** so they can see the whole subject at once, zoom into a branch to chat with it, explore another Studio option like Audio Overview or Study Guide, and save 3 quick takeaways into `proof/phase0-notebooklm-mindmap.md`).
 2. **Guided Interview (1–2 questions per turn, NOT all at once):**
