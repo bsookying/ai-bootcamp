@@ -69,6 +69,16 @@ Every card answers the exact 5 questions that actually matter in real life: **Wh
 
 ---
 
+> ### Callout: What Is Google AI Studio? (Your `$0` Free API Key & Sandbox)
+>
+> * **What is it?** Google's free web workbench (`aistudio.google.com`) for testing Gemini models, prototyping structured outputs/tools visually, and generating a free `GEMINI_API_KEY`.
+> * **What does it do?** Lets you experiment with system prompts, JSON schemas, tool calling, and even upload videos/PDFs right in your browser—then click **`Get code`** to export working Python code. It also includes **Stream Realtime**, where you can share your screen and talk live to Gemini if you get stuck on an error.
+> * **How does AI use it?** Your Phase 2 Python agents call the Gemini API using the free `GEMINI_API_KEY` you generate here, so you can run real agents and 25-case eval suites without putting down a credit card.
+> * **What's important to know?** Free-tier keys are perfect for learning and personal portfolio testing (note: Google's free tier may use prompts to improve models, so never paste private personal/employer secrets—stick to public or sample data!).
+> * **How you will interact with it (~2 min):** Visit [aistudio.google.com/apikey](https://aistudio.google.com/apikey) → click **Create API key** → paste it into your local `.env` file as `GEMINI_API_KEY=...`.
+
+---
+
 > ### Callout: What Are Tokens & the Context Window?
 >
 > * **What is it?** A **token** is a chunk of text (roughly ¾ of an English word). The **Context Window** is the AI model's short-term working memory—the maximum number of tokens it can "see" at once in a single conversation.

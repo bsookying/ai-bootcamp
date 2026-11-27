@@ -1,6 +1,7 @@
 # Directory Update Log
 
 ## 2026-11-27
+* **Google AI Studio ($0 On-Ramp)**: Added a dedicated 5-part Google AI Studio callout card to `docs/00b-setup-and-glossary.md`, updated `.env.example` to highlight the free `GEMINI_API_KEY` from `aistudio.google.com/apikey`, and added the `$0` starter tip to Phase 2 (`docs/02-agent-building-roadmap.md`).
 * **YouTube Video Card in Start Here**: Rendered a 1080p animated-waveform video from `Build_AI_Agents_with_a_Terminal_Coach.m4a`, uploaded it to `@learnaiwithhappy` (`https://youtu.be/lAUQLlpouUo`), and embedded a 1-click clickable video card (`assets/start-here-video-cover.png`) right at the top of `README.md`.
 * **Start-Here Voice Overview**: Featured `Build_AI_Agents_with_a_Terminal_Coach.m4a` (`1:47` / `~2 min`) at the very top of `README.md` as the first step before Step 0, added it to the Repository Map, and updated `AGENTS.md` Phase 0 kickoff to check if learners listened to it.
 * **Time Estimates Everywhere**: Added realistic time estimates (`~X min` / `~X hrs`) to every step in `README.md` (including an `Est. Time` column in the Phase Table), every phase header box (`docs/00`–`06`), Phase 1's step-by-step checklist, and Coaching Rule #8 in `AGENTS.md` so busy learners can easily fit progress around a full-time job.

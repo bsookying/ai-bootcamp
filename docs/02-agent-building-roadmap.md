@@ -31,8 +31,9 @@ People make "AI agents" sound like rocket science. Under the hood, a basic agent
 3. **A Loop** (`while` the LLM asks to use a tool → run the tool → hand the result back to the LLM → repeat until it gives a final answer).
 4. **Structured Output** (forcing the final answer into clean JSON so other software can reliably use it).
 
-### What You'll Build
-With Antigravity coaching you line-by-line, you'll build a tiny ~50-line script in `projects/00-first-agent/` with 2–3 simple tools. Once you see that loop run with your own eyes, **zero agent frameworks will ever feel mysterious again**.
+### What You'll Build (~60 min)
+* **$0 Free API Key Tip (~2 min):** Grab a free `GEMINI_API_KEY` at [aistudio.google.com/apikey](https://aistudio.google.com/apikey) (no credit card required) and paste it into your local `.env` file—or use Anthropic/OpenAI if you prefer.
+* With Antigravity or Claude Code coaching you line-by-line, you'll build a tiny ~50-line script in `projects/00-first-agent/` with 2–3 simple tools. Once you see that loop run with your own eyes, **zero agent frameworks will ever feel mysterious again**.
 
 ---
 
