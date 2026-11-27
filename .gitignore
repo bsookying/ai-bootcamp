@@ -1,0 +1,38 @@
+# Secrets & Local Environment (NEVER commit API keys!)
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / JavaScript / TypeScript
+node_modules/
+dist/
+build/
+.next/
+npm-debug.log*
+
+# OS & Editor Noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Logs & Temporary Outputs
+*.log
+tmp/
+temp/

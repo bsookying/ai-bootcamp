@@ -1,0 +1,71 @@
+# AI Agent Builder Bootcamp
+
+Welcome! This repository is a **self-paced, AI-coached bootcamp** designed to take you from *"I know what LLMs and agents can do"* to **building real AI agents and shipping a portfolio that gets noticed**—whether you're aiming for a **full-time job**, **freelance clients**, or **building an audience as a content creator**.
+
+You don't need a computer science degree. You just need curiosity, this repository, and **Antigravity**.
+
+---
+
+## How to Start (Literally One Prompt)
+
+1. **Open this folder (`ai-bootcamp`) in Antigravity.**
+2. **Copy and paste this exact prompt** into the Antigravity chat:
+
+```text
+Read AGENTS.md and start my AI Bootcamp from Phase 0.
+```
+
+That's it. Antigravity will become your personal bootcamp coach, explain everything in plain English, ask you a few questions about *your* goals (zero pressure—you decide your own path), and walk you step-by-step through setting up your workspace, learning how agents really work, and building your first 3 portfolio projects.
+
+---
+
+## What You'll Build & Learn
+
+This bootcamp is organized into **4 clear phases** so you never feel lost or stuck in "tutorial hell":
+
+| Phase | Focus | What You Walk Away With |
+| :--- | :--- | :--- |
+| **Phase 0** | **Pick Your Lane** | Clarity on whether you're targeting a **Full-Time Job**, **Freelancing**, **Content Creation** (or a hybrid), saved in `docs/my-profile.md`. |
+| **Phase 1** | **Project Folders & OKF** | A clean, pro-level folder structure and your own **Open Knowledge Format (OKF)** documentation system—giving both you and Antigravity instant, structured memory across sessions. |
+| **Phase 2** | **How Agents Actually Work** | Hands-on mastery of the real building blocks: a **50-line agent from scratch** (no black-box magic), **MCP (Model Context Protocol)** tools, and the **Production Trio** (Evals, Guardrails, Tracing). |
+| **Phase 3** | **The Portfolio Factory** | **3 real-world portfolio projects** (not generic "chat with a PDF" clones), each packaged with an architecture diagram, eval scorecard, and a 60–90 second demo video. |
+
+---
+
+## Why This Repo Is Structured Like This
+
+Most beginners get stuck because they:
+1. Watch 30 hours of YouTube tutorials without building anything end-to-end.
+2. Keep messy folders full of half-finished scripts they forget about a week later.
+3. Have to re-explain their project to their AI assistant every time they start a new chat.
+
+This repo solves all three by combining **guided hands-on building** with **Open Knowledge Format (OKF)** documentation in `docs/`. Every time you finish a session, you update your `docs/log.md`—so tomorrow, Antigravity picks up right where you left off.
+
+---
+
+## Repository Map
+
+* [`AGENTS.md`](./AGENTS.md) — The coaching playbook Antigravity follows when mentoring you.
+* [`prompts/start-bootcamp.md`](./prompts/start-bootcamp.md) — The Day-1 kickoff prompt + handy prompts for future sessions.
+* [`docs/index.md`](./docs/index.md) — Progressive-disclosure map of all bootcamp guides (OKF format).
+* [`docs/log.md`](./docs/log.md) — Your chronological learning & build journal.
+* [`templates/`](./templates/) — Ready-to-use templates for OKF concept docs, your personal profile, and recruiter-ready project READMEs.
+* [`projects/`](./projects/) — Where your hands-on labs and portfolio projects live.
+
+---
+
+## First-Time Git Setup (If You Haven't Cloned Yet)
+
+If you're reading this on GitHub and want to pull it onto your computer:
+
+```bash
+# 1. Create a clean folder for all your coding/AI projects
+mkdir -p ~/projects
+cd ~/projects
+
+# 2. Clone this repo
+git clone https://github.com/bsookying/ai-bootcamp.git
+cd ai-bootcamp
+```
+
+Then open `~/projects/ai-bootcamp` in **Antigravity** and paste the one prompt above!
