@@ -147,11 +147,11 @@ Your AI coach will walk you through each of these steps one by one right now:
 3. **Create your first OKF Concept Doc (~10 min):** `docs/my-first-agent-idea.md` using `templates/okf-concept-template.md`, brainstorming one annoying real-world task you'd love an agent to automate.
 4. **Register it (~3 min):** Add a link in `docs/index.md` and log your progress in `docs/log.md`.
 5. **Push to GitHub (~2 min):** (`git add`, `git commit`, `git push`) so your progress is safely backed up and portable.
-6. **The "Two-Tool Handoff" Challenge (~10 min — Try Both Antigravity AND Claude Code!):**
-   * Whichever tool you started in, wrap up your session by updating `docs/log.md`.
-   * Open the **other** tool in this exact same `ai-bootcamp` folder (`claude` in your terminal for Claude Code, or open the folder in Antigravity) and paste:
+6. **The "Two-Model Handoff" Challenge (~10 min — Try Both Gemini AND Claude Inside Antigravity!):**
+   * On **Google AI Pro**, Antigravity gives you **both Gemini models and Claude Sonnet/Opus 5.5** in two separate quota pools (no extra subscription needed!).
+   * Wrap up your current chat by updating `docs/log.md`. Then open a **brand-new chat in Antigravity**, switch the model picker to the **other model family** (e.g., from Gemini → Claude Sonnet 5.5, or optionally into standalone Claude Code CLI if you own it), and paste:
      ```text
      Read AGENTS.md, docs/my-profile.md, and docs/log.md, then tell me where we left off and walk me through our next step.
      ```
-   * Watch how the second AI agent immediately knows your goals, your profile, and your last step—**that** is the real-world power of clean project folders + OKF!
+   * Watch how a completely different AI model immediately knows your goals, your profile, and your last step—**that** is the real-world power of clean project folders + OKF!
 7. **Practice the 30-Second Wrap-Up Habit:** At the end of every future session, ask Antigravity or Claude Code to update `docs/log.md` before closing.

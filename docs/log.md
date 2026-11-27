@@ -1,6 +1,7 @@
 # Directory Update Log
 
 ## 2026-11-27
+* **Google AI Pro Clarity (No Separate Claude Code Needed)**: Clarified across `README.md`, `docs/00b-setup-and-glossary.md`, `docs/01-project-folders-and-okf.md`, and `AGENTS.md` that Google AI Pro users already get both Gemini and Claude Sonnet/Opus 5.5 inside Antigravity (updating Phase 1's handoff challenge to a **Gemini ↔ Claude Two-Model Handoff** inside Antigravity, keeping standalone Claude Code CLI optional).
 * **Day-1 Polish (Install Links + NotebookLM Touchpoint #2)**: Added exact Windows/Mac install links to `docs/00b-setup-and-glossary.md` and wired NotebookLM Touchpoint #2 (uploading personalized `docs/my-profile.md` + Phase 1 docs for a tailored Audio Overview commute podcast + running `check_progress.py` & `git push`) into the end of Phase 0 in `AGENTS.md`.
 * **4-Step Interactive Learning Loop**: Wired the repeatable **Map & Listen (NotebookLM) → Build Together (Antigravity/Claude Code) → Teach It Back → Prove & Port** loop across `README.md`, `AGENTS.md`, `prompts/start-bootcamp.md`, and added dedicated **NotebookLM Drop-In Boxes** to Phases 1, 2, and 3 (`docs/01`, `docs/02`, `docs/03`).
 * **Google AI Studio ($0 On-Ramp)**: Added a dedicated 5-part Google AI Studio callout card to `docs/00b-setup-and-glossary.md`, updated `.env.example` to highlight the free `GEMINI_API_KEY` from `aistudio.google.com/apikey`, and added the `$0` starter tip to Phase 2 (`docs/02-agent-building-roadmap.md`).

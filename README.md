@@ -14,7 +14,7 @@ Before reading or clicking anything else, hit play on our **1-minute 47-second V
 
 Welcome! This repository is a **self-paced, AI-coached bootcamp** designed to take you from *"I know what LLMs and agents can do"* to **building real AI agents and shipping a portfolio that gets noticed**—whether you're aiming for a **full-time job**, **freelance clients**, or **building an audience as a content creator**.
 
-You don't need a computer science degree or prior terminal experience. You just need curiosity, this repository, and **Antigravity** + **Claude Code** (you'll get hands-on experience with **both**!).
+You don't need a computer science degree or prior terminal experience. You just need curiosity, this repository, and **Antigravity** (if you're on **Google AI Pro**, you already have **both Gemini and Claude models** built right in—no separate Claude subscription needed!).
 
 ---
 
@@ -40,7 +40,7 @@ Click the green **"Use this template"** button at the top right of this GitHub p
 New to opening folders or using a terminal? No worries—here is the exact click-by-click path:
 1. **Download ("clone") your new repo** using the quick copy-paste commands in [First-Time Setup & Portability](#first-time-setup--portability) right below (~2 min).
 2. **Open that folder in Antigravity:** Launch **Antigravity** → click **File → Open Folder** → select your new `ai-bootcamp` folder inside `projects/` (~1 min).
-   * *(Or if you want to start in **Claude Code**: inside that same terminal window where you ran `cd ai-bootcamp`, simply type `claude` and press Enter.)*
+   * *(Optional: if you already have Anthropic's standalone **Claude Code** CLI, `CLAUDE.md` is included too—just type `claude` in that folder, though no separate subscription is required!)*
 
 ### Step 3 (~5 min): Paste Your First Prompt (Here's What Will Happen)
 Before you paste anything, here is **what this prompt does** and **what you should expect to see**:
@@ -76,7 +76,7 @@ This bootcamp is organized into **4 clear phases** (plus **Everyday AI Habits**)
 | Phase | Focus | Est. Time | What You Walk Away With |
 | :--- | :--- | :--- | :--- |
 | **Phase 0** | **Pick Your Lane & Day-0 Glossary** | **~20 min** | Clarity on your track (**Full-Time Job**, **Freelancing**, **Content Creation**, or **Hybrid**) saved in `docs/my-profile.md`, plus plain-English 5-part cards for `.env`, Git, APIs, MCP, and more ([`docs/00b-setup-and-glossary.md`](./docs/00b-setup-and-glossary.md)). |
-| **Phase 1** | **Folders, AI Rules, Portability & OKF** | **~45 min** | A clean `projects/` setup, **Global vs. Project Rules**, **GitHub portability** (switch computers in 3 commands), **OKF** AI-efficient docs, and a live **Antigravity ↔ Claude Code handoff**. |
+| **Phase 1** | **Folders, AI Rules, Portability & OKF** | **~45 min** | A clean `projects/` setup, **Global vs. Project Rules**, **GitHub portability** (switch computers in 3 commands), **OKF** AI-efficient docs, and a live **Gemini ↔ Claude model handoff** inside Antigravity. |
 | **Phase 2** | **How Agents Actually Work** | **~4–6 hrs** *(split over 1 wk)* | Hands-on mastery of the real building blocks: a **50-line agent from scratch** (no black-box magic), **MCP (Model Context Protocol)** tools, and the **Production Trio** (Evals, Guardrails, Tracing). |
 | **Phase 3** | **The Portfolio Factory** | **~2–4 wks** *(5–8 hrs/wk)* | **3 real-world portfolio projects** (not generic "chat with a PDF" clones), graded against a **10-Point Portfolio Readiness Scorecard** with demo videos, diagrams, and eval metrics. |
 | **Bonus** | **Everyday AI Habits & Productivity** | **~15 min setup** | Practical daily playbooks + **recurring AI tasks** (like a scheduled Gemini AI Job Scout & morning learning recap) to build real AI habits every day ([`docs/05-ai-personal-productivity.md`](./docs/05-ai-personal-productivity.md)). |

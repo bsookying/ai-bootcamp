@@ -20,14 +20,14 @@ timestamp: 2026-11-27T07:56:00-08:00
 
 ## Part 1: Quick Setup Check & Install Links (Windows & macOS — ~5–10 min)
 
-You only need **4 tools** for this entire bootcamp. Run the quick check command in PowerShell (Windows) or Terminal (Mac)—if any tool is missing, use the install link right next to it (or ask your AI coach for help!):
+You only need **3 core tools** for this entire bootcamp (assuming **Google AI Pro**, **Antigravity** already includes **both Gemini and Claude Sonnet/Opus 5.5 models** under one plan—no separate Claude Code purchase needed!). Run the quick check command in PowerShell (Windows) or Terminal (Mac):
 
 | Tool | What It Is (Plain English) | Quick Check Command | If Missing — Install Here |
 | :--- | :--- | :--- | :--- |
 | **Git** | Time-machine & sync engine that backs up your folders to GitHub. | `git --version` | **Win:** [git-scm.com/download/win](https://git-scm.com/download/win) *(accept defaults)* · **Mac:** `xcode-select --install` |
 | **Python 3.10+** | The #1 programming language for building AI agents and eval scripts. | `python --version` *(Mac: `python3 --version`)* | **Win:** [python.org/downloads](https://www.python.org/downloads/) *(check **"Add Python to PATH"**!)* · **Mac:** `brew install python` or [python.org](https://www.python.org/downloads/) |
-| **Antigravity** | Your visual, workspace-aware AI coding agent (reads `AGENTS.md`). | Open this folder in Antigravity | Download from your Antigravity invite / desktop installer |
-| **Claude Code** | Anthropic's terminal-native AI coding agent (auto-reads `CLAUDE.md`). | `claude --version` | **Win / Mac:** [docs.anthropic.com/claude-code](https://docs.anthropic.com/en/docs/claude-code/overview) *(requires Node.js 18+ or native installer)* |
+| **Antigravity** | Your visual, workspace-aware AI coding agent (reads `AGENTS.md`, includes both **Gemini** and **Claude** models on Google AI Pro!). | Open this folder in Antigravity | Download from your Antigravity installer |
+| *(Optional)* **Claude Code CLI** | Anthropic's standalone terminal coding agent (auto-reads `CLAUDE.md`). **Not required**—only if you already have a separate Anthropic subscription. | `claude --version` | [docs.anthropic.com/claude-code](https://docs.anthropic.com/en/docs/claude-code/overview) |
 
 ---
 
