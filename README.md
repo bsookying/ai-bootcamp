@@ -98,4 +98,13 @@ git clone https://github.com/YOUR_USERNAME/ai-bootcamp.git
 cd ai-bootcamp
 ```
 
-3. **Now open that `ai-bootcamp` folder in Antigravity** (`File → Open Folder → projects/ai-bootcamp`)—or type `claude` in the terminal for Claude Code—and paste the **Step 3** prompt above!
+### What to Expect & What to Do Next
+
+* **How you know it worked:** You'll see a short message like `Cloning into 'ai-bootcamp'... done.`, and your terminal prompt will now end with `ai-bootcamp` (meaning you're inside your new project folder).
+* **What to do next:**
+  1. **Open the folder in Antigravity:** Launch **Antigravity** → click **File → Open Folder** → pick `projects/ai-bootcamp`. *(Or if you want to start in **Claude Code**, just type `claude` right here in this terminal and press Enter.)*
+  2. **Paste your kickoff prompt:**
+     ```text
+     Read AGENTS.md and start my AI Bootcamp from Phase 0.
+     ```
+  3. **Follow your coach:** Your AI coach will greet you in plain English, ask 1–2 quick questions about your goals, create your personalized `docs/my-profile.md`, and guide you step-by-step from there—no guessing required!
