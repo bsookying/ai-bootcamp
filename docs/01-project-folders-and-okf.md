@@ -120,12 +120,19 @@ Your normal Markdown notes, diagrams, and decisions go right here!
 
 ## Part 3: Your Hands-On Phase 1 Checklist
 
-Antigravity will walk you through each of these steps one by one right now:
+Your AI coach will walk you through each of these steps one by one right now:
 
 1. **Verify your root projects folder** (`~/projects` on Mac or `C:\Users\<name>\projects` on Windows).
 2. **Inspect this repo's live OKF files** (`docs/index.md`, `docs/log.md`, and your newly created `docs/my-profile.md`) so you can see how they connect.
 3. **Create your first OKF Concept Doc** (`docs/my-first-agent-idea.md`) using `templates/okf-concept-template.md`, brainstorming one annoying real-world task you'd love an agent to automate.
 4. **Register it** in `docs/index.md` and log your progress in `docs/log.md`.
-5. **Practice the 30-Second Wrap-Up Habit:** At the end of every future session, ask Antigravity to update `docs/log.md` before closing the chat.
+5. **The "Two-Tool Handoff" Challenge (Try Both Antigravity AND Claude Code!):**
+   * **Why try both?** Companies use different AI coding tools, and knowing both **Antigravity** and **Claude Code** shows you understand the *engineering workflow*, not just one button in one app.
+   * **How it works:** Whichever tool you started in, wrap up your session by updating `docs/log.md`. Then open the **other** tool in this exact same `ai-bootcamp` folder (`claude` in your terminal for Claude Code, or open the folder in Antigravity) and paste:
+     ```text
+     Read AGENTS.md, docs/my-profile.md, and docs/log.md, then tell me where we left off and walk me through our next step.
+     ```
+   * Watch how the second AI agent immediately knows your goals, your profile, and your last step—**that** is the magic of clean project folders + OKF!
+6. **Practice the 30-Second Wrap-Up Habit:** At the end of every future session, ask Antigravity or Claude Code to update `docs/log.md` before closing.
 
-Once you've done this once, you have a pro documentation workflow you can reuse on every project for the rest of your career!
+Once you've done this once, you have a pro documentation workflow you can reuse on every project—with *any* AI coding tool—for the rest of your career!

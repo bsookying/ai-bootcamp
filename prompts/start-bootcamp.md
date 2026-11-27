@@ -8,13 +8,13 @@ timestamp: 2026-11-27T07:25:00-08:00
 
 # Bootcamp Prompts Cheat Sheet
 
-You don't need to memorize complicated prompt engineering tricks to use this bootcamp. Just copy and paste the prompt that matches where you are.
+You don't need to memorize complicated prompt engineering tricks to use this bootcamp. Just copy and paste the prompt that matches where you are—these work identically in **both Antigravity and Claude Code**.
 
 ---
 
 ## Day 1: Start the Bootcamp (The One Prompt)
 
-Paste this into Antigravity the very first time you open this repo:
+Paste this into **Antigravity** or **Claude Code** the very first time you open this repo:
 
 ```text
 Read AGENTS.md and start my AI Bootcamp from Phase 0.
@@ -22,9 +22,9 @@ Read AGENTS.md and start my AI Bootcamp from Phase 0.
 
 ---
 
-## Returning Session: Pick Up Where You Left Off
+## Returning Session (or Switching Between Antigravity & Claude Code!)
 
-Next time you open Antigravity in a fresh chat:
+Next time you open a fresh chat—or when you switch from Antigravity to Claude Code (or vice versa) in the same folder:
 
 ```text
 Read AGENTS.md, docs/my-profile.md, and docs/log.md, then tell me where we left off and walk me through our next step.

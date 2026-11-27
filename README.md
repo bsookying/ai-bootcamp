@@ -2,21 +2,21 @@
 
 Welcome! This repository is a **self-paced, AI-coached bootcamp** designed to take you from *"I know what LLMs and agents can do"* to **building real AI agents and shipping a portfolio that gets noticed**—whether you're aiming for a **full-time job**, **freelance clients**, or **building an audience as a content creator**.
 
-You don't need a computer science degree. You just need curiosity, this repository, and **Antigravity**.
+You don't need a computer science degree. You just need curiosity, this repository, and **Antigravity** + **Claude Code** (you'll get hands-on experience with **both**!).
 
 ---
 
 ## How to Start (3 Minutes, Literally One Prompt)
 
 1. **Create your own copy:** Click the green **"Use this template"** button at the top right of this GitHub page → **"Create a new repository"** → name it `ai-bootcamp` (Private or Public—your choice!).
-2. **Clone *your* new repo** to your computer (see commands at the bottom if you need a hand) and open that folder in **Antigravity**.
-3. **Copy and paste this exact prompt** into the Antigravity chat:
+2. **Clone *your* new repo** to your computer (see commands at the bottom if you need a hand) and open that folder in **Antigravity** (or run `claude` inside that folder with **Claude Code**).
+3. **Copy and paste this exact prompt** into the chat:
 
 ```text
 Read AGENTS.md and start my AI Bootcamp from Phase 0.
 ```
 
-That's it. Antigravity will become your personal bootcamp coach, explain everything in plain English, ask you a few questions about *your* goals (zero pressure—you decide your own path), and walk you step-by-step through setting up your workspace, learning how agents really work, and building your first 3 portfolio projects.
+That's it. Your AI coach will explain everything in plain English, ask you a few questions about *your* goals (zero pressure—you decide your own path), and walk you step-by-step through setting up your workspace, trying **both Antigravity and Claude Code** on the same project, learning how agents really work, and building your first 3 portfolio projects.
 
 ---
 
@@ -46,7 +46,8 @@ This repo solves all three by combining **guided hands-on building** with **Open
 
 ## Repository Map
 
-* [`AGENTS.md`](./AGENTS.md) — The coaching playbook Antigravity follows when mentoring you.
+* [`AGENTS.md`](./AGENTS.md) — The coaching playbook **Antigravity** follows when mentoring you.
+* [`CLAUDE.md`](./CLAUDE.md) — Auto-loaded instructions so **Claude Code** follows the exact same coaching playbook seamlessly.
 * [`prompts/start-bootcamp.md`](./prompts/start-bootcamp.md) — The Day-1 kickoff prompt + handy prompts for future sessions.
 * [`docs/index.md`](./docs/index.md) — Progressive-disclosure map of all bootcamp guides (OKF format).
 * [`docs/log.md`](./docs/log.md) — Your chronological learning & build journal.
