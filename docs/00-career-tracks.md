@@ -8,6 +8,12 @@ timestamp: 2026-11-27T07:26:00-08:00
 
 # Phase 0 — Choosing Your AI Career Track
 
+> **Why You're Learning This:** Without picking a lane first, it's easy to waste months learning random AI tools that don't match the job or lifestyle you actually want.
+>
+> **How You Apply It:** Your choice here directly shapes your tech stack, the 3 portfolio projects you build in Phase 3, and how you position your experience to hiring managers, clients, or an audience.
+>
+> **What "Done" Looks Like:** You've completed the short Phase 0 interview with your AI coach and saved your personalized track, interests, and 3-project plan in `docs/my-profile.md`.
+
 "Breaking into AI" is way too vague—it's like saying "breaking into medicine." A surgeon, a pharmacist, and a health YouTuber all work in medicine, but they prepare completely differently.
 
 ## No Tech Background or Desk Job? You're in the Right Place

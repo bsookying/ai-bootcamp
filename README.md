@@ -26,10 +26,10 @@ This bootcamp is organized into **4 clear phases** so you never feel lost or stu
 
 | Phase | Focus | What You Walk Away With |
 | :--- | :--- | :--- |
-| **Phase 0** | **Pick Your Lane** | Clarity on whether you're targeting a **Full-Time Job**, **Freelancing**, **Content Creation** (or a hybrid), saved in `docs/my-profile.md`. |
-| **Phase 1** | **Project Folders & OKF** | A clean, pro-level folder structure and your own **Open Knowledge Format (OKF)** documentation system—giving both you and Antigravity instant, structured memory across sessions. |
+| **Phase 0** | **Pick Your Lane & Day-0 Glossary** | Clarity on your track (**Full-Time Job**, **Freelancing**, **Content Creation**, or **Hybrid**) saved in `docs/my-profile.md`, plus plain-English 5-part cards for `.env`, Git, APIs, MCP, and more ([`docs/00b-setup-and-glossary.md`](./docs/00b-setup-and-glossary.md)). |
+| **Phase 1** | **Folders, AI Rules, Portability & OKF** | A clean `projects/` setup, **Global vs. Project Rules**, **GitHub portability** (switch computers in 3 commands), **OKF** AI-efficient docs, and a live **Antigravity ↔ Claude Code handoff**. |
 | **Phase 2** | **How Agents Actually Work** | Hands-on mastery of the real building blocks: a **50-line agent from scratch** (no black-box magic), **MCP (Model Context Protocol)** tools, and the **Production Trio** (Evals, Guardrails, Tracing). |
-| **Phase 3** | **The Portfolio Factory** | **3 real-world portfolio projects** (not generic "chat with a PDF" clones), each packaged with an architecture diagram, eval scorecard, and a 60–90 second demo video. |
+| **Phase 3** | **The Portfolio Factory** | **3 real-world portfolio projects** (not generic "chat with a PDF" clones), graded against a **10-Point Portfolio Readiness Scorecard** with demo videos, diagrams, and eval metrics. |
 | **Bonus** | **Everyday AI Productivity** | Practical daily playbooks ([`docs/05-ai-personal-productivity.md`](./docs/05-ai-personal-productivity.md)) for learning faster, job-search prep, life admin, and spotting tasks to automate. |
 
 ---

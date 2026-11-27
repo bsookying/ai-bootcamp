@@ -1,9 +1,10 @@
 # Bootcamp Curriculum (Read in Order)
 
 * [Phase 0 — Choosing Your AI Career Track](./00-career-tracks.md) - Honest comparison of Full-Time Job, Freelancing, Content Creation, and Hybrid paths
-* [Phase 1 — Project Folders & Open Knowledge Format (OKF)](./01-project-folders-and-okf.md) - Why workspace hygiene and OKF documentation are a superpower for humans and AI agents, with step-by-step setup
+* [Day 0 — Setup Checklist & Plain-English AI Glossary](./00b-setup-and-glossary.md) - Windows/Mac tool check plus 5-part callout cards for `.env`, Git/GitHub, APIs, Tokens, Context Windows, JSON, MCP, Evals, and Global vs. Project Rules
+* [Phase 1 — Project Folders, AI Rules, Portability & OKF](./01-project-folders-and-okf.md) - Why workspace hygiene, Global vs. Project rules, GitHub portability, and OKF documentation supercharge both humans and AI agents
 * [Phase 2 — Core AI Agent Building Roadmap](./02-agent-building-roadmap.md) - The 4-stage hands-on sequence: 50-line agent from scratch, MCP, Evals/Guardrails/Tracing, and choosing one stack
-* [Phase 3 — The Portfolio Factory](./03-portfolio-factory.md) - 3 real-world portfolio projects and how to package them with demo videos, diagrams, and metrics
+* [Phase 3 — The Portfolio Factory](./03-portfolio-factory.md) - 3 real-world portfolio projects, packaging tips, and the 10-Point Portfolio Readiness Scorecard
 * [Optional — Content Creator & Build-in-Public Playbook](./04-content-creator-playbook.md) - How sharing your builds on LinkedIn, X, or YouTube accelerates either a job search or client work
 * [Everyday AI — Personal Productivity Playbook](./05-ai-personal-productivity.md) - Copy-paste playbooks for learning faster, job-search prep, life admin, and spotting tasks ready to turn into agents
 

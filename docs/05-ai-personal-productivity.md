@@ -8,6 +8,12 @@ timestamp: 2026-11-27T07:47:00-08:00
 
 # Using AI for Everyday Personal Productivity
 
+> **Why You're Learning This:** Using AI daily for your own life frees up 3–5 hours a week *and* builds the real-world "AI intuition" you need to spot what makes a great automated agent.
+>
+> **How You Apply It:** Use the 6 copy-paste playbooks below for learning faster, job-search prep, and life admin—and use the **Rule of Three** to spot repetitive personal tasks worth turning into agents.
+>
+> **What "Done" Looks Like:** You've run at least one 10-minute Quick Win on a real task from your own to-do list and logged what worked in `docs/log.md`.
+
 Before you ever build a custom agent for a company, the single best way to build **AI intuition** is to use AI every day to make **your own life easier**.
 
 Why? Two reasons:

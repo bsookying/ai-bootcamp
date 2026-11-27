@@ -8,6 +8,12 @@ timestamp: 2026-11-27T07:28:00-08:00
 
 # Phase 2 — Core AI Agent Building Roadmap
 
+> **Why You're Learning This:** Anyone can paste a prompt into a chat window, but companies pay for builders who understand how agents work under the hood—tools, loops, structured data, MCP, and automated testing.
+>
+> **How You Apply It:** These 4 stages become the exact technical foundation powering your 3 portfolio projects (and the exact concepts interviewers ask about when evaluating AI builders).
+>
+> **What "Done" Looks Like:** You've run your own 50-line agent from scratch, connected and built an MCP tool, written a small eval test + human approval gate, and picked your primary stack.
+
 Most beginners get stuck watching 30 hours of tutorials or jumping straight into heavy frameworks without understanding what's happening underneath.
 
 You're going to skip that trap by learning in **4 crisp, hands-on stages**—each one building directly on the last.

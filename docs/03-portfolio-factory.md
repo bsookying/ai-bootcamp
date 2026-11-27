@@ -8,6 +8,12 @@ timestamp: 2026-11-27T07:29:00-08:00
 
 # Phase 3 — The Portfolio Factory
 
+> **Why You're Learning This:** Without a computer science degree, your **portfolio IS your resume**. Generic chatbot tutorials get ignored; real, tested systems with clear metrics get interviews and clients.
+>
+> **How You Apply It:** You will ship 3 distinct, real-world agent repos—each packaged so a busy hiring manager or founder understands your impact in under 60 seconds.
+>
+> **What "Done" Looks Like:** All 3 portfolio repos are live on your GitHub, each passes the **10-Point Portfolio Readiness Scorecard** below, and you've recorded a crisp 60–90 second demo video for each one.
+
 Here is the honest truth about breaking into AI without a traditional CS degree: **nobody cares about certificates—everybody cares about proof you can ship working, reliable systems.**
 
 Skip the generic *"Chat with my PDF"* wrapper—thousands of beginners have that exact tutorial repo. Instead, you are going to build **3 distinct, real-world portfolio projects** tailored to your background and chosen track.
@@ -47,6 +53,23 @@ Hiring managers and busy founders spend **less than 60 seconds** on a GitHub rep
 2. **One-Glance Architecture Diagram:** A simple Mermaid flowchart (`Input → Agent Loop → Tools/MCP → Guardrail → Output`) so anyone understands the system in 5 seconds.
 3. **Real Numbers:** *"Cuts manual research from 20 min to 45 sec · $0.03/run · 92% pass rate across 30 eval cases."*
 4. **Clean OKF `docs/` Folder:** Shows clear architectural thinking, trade-offs, and a chronological `log.md`.
+
+---
+
+## The 10-Point Portfolio Readiness Scorecard
+
+Before putting any project on your resume or LinkedIn, grade it with Antigravity or Claude Code (`"Grade my project against the 10-point scorecard in docs/03-portfolio-factory.md"`):
+
+- [ ] **1. Real Problem:** Solves a genuine messy workflow (not a generic "chat with PDF" clone).
+- [ ] **2. 60–90s Demo Video:** Embedded or linked right at the top of `README.md`.
+- [ ] **3. Architecture Diagram:** Clear Mermaid flowchart showing inputs, tools/MCP, guardrails, and outputs.
+- [ ] **4. Measured Evals:** Includes an `evals/` script with real test cases and a reported pass rate (%).
+- [ ] **5. Cost & Speed Metrics:** Reports average runtime (seconds) and cost per run ($).
+- [ ] **6. Human-in-the-Loop Guardrail:** Requires explicit approval before risky external actions.
+- [ ] **7. Clean `.env` Hygiene:** `.env.example` included, `.env` in `.gitignore`, zero leaked keys in git history.
+- [ ] **8. Reproducible Setup:** Clear 3-step Quickstart anyone can follow locally.
+- [ ] **9. OKF `docs/` Bundle:** Includes `docs/index.md`, `docs/log.md`, and an architecture/decisions note.
+- [ ] **10. Public & Polished:** Clean standalone public GitHub repo with a crisp description and pinned on your GitHub profile.
 
 ---
 
