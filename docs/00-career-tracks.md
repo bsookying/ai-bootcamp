@@ -10,18 +10,28 @@ timestamp: 2026-11-27T07:26:00-08:00
 
 "Breaking into AI" is way too vague—it's like saying "breaking into medicine." A surgeon, a pharmacist, and a health YouTuber all work in medicine, but they prepare completely differently.
 
+## No Tech Background or Desk Job? You're in the Right Place
+
+This bootcamp is built for **early-career builders and career-switchers**—whether you're coming from a **hands-on job** (like movie production, trades, hospitality, retail, or logistics), fresh out of school, or just tired of work that doesn't excite you.
+
+You do **not** need a computer science degree or a corporate desk job to break into the AI agent world. You have two great ways to pick real-world projects for your portfolio:
+1. **Use the insider headaches you've seen up close:** Even in hands-on work, there is tons of messy back-office paperwork around you (for example, on a film set: call sheets, script revisions, location permits, vendor receipts, and crew logistics). Tech grads have never seen those problems—you have.
+2. **Or make a 100% clean break:** Pick a hobby, interest, or public dataset/API you genuinely enjoy and build reliable agents around that.
+
+---
+
 In the AI agent world, there are **three main lanes** (plus one powerful **hybrid**). There is no "right" answer—only the one that fits your personality, risk tolerance, and financial goals.
 
 ---
 
 ## Path A: Full-Time Job (Stability & Team Learning)
 
-**What it looks like:** You get hired by a company to build, integrate, or support AI agents and internal automations.
+**What it looks like:** You get hired by a company to build, wire up, test, or support AI agents and workflow automations.
 
-* **Real job titles to look for:**
-  * *AI Automation Specialist* / *AI Operations Engineer*
-  * *Solutions Engineer (AI)* / *Forward-Deployed Engineer*
-  * *Junior Applied AI Engineer* / *AI Product Builder*
+* **Realistic early-career titles to target:**
+  * *AI Operations Associate* / *Junior AI Automation Specialist*
+  * *Technical Implementation Specialist (AI)* / *Junior Solutions Engineer*
+  * *Junior Applied AI Builder* / *AI Workflow Developer*
 * **Pros:** Steady paycheck, health benefits, structured problems, and you get paid to learn alongside experienced engineers.
 * **Trade-offs:** Hiring processes can take time, and you have to prove your skills with a **strong portfolio** if you don't have a traditional CS degree.
 * **What hiring managers look for:** Clean GitHub repos, proof you can wire real APIs/MCP tools, basic **evals** (proof your agent is reliable), and clear written documentation (which is why we teach **OKF** in Phase 1!).
