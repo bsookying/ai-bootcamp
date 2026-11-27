@@ -12,6 +12,8 @@ timestamp: 2026-11-27T07:56:00-08:00
 >
 > **How You Apply It:** Keep this page bookmarked as your plain-English translator. Whenever Antigravity or Claude Code mentions a term you're fuzzy on, check its 5-part card below so you always understand *what* it is, *how AI uses it*, and *how you'll interact with it*.
 >
+> **Estimated Time:** ~15 minutes (5 min tool check + 10 min skimming the 5-part concept cards; bookmark as a reference anytime).
+>
 > **What "Done" Looks Like:** You've verified Git, Python, Antigravity, and Claude Code on your machine—and you understand what `.env` is so you never accidentally leak an API key.
 
 ---

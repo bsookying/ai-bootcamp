@@ -12,6 +12,8 @@ timestamp: 2026-11-27T07:47:00-08:00
 >
 > **How You Apply It:** Set up 2–3 recurring daily/weekly AI habits (like a Gemini scheduled job scout and a next-day learning recap) plus use the 6 copy-paste playbooks below—and use the **Rule of Three** to spot repetitive tasks worth turning into full agents.
 >
+> **Estimated Time:** ~15 minutes one-time setup for your recurring AI habits + ~10 minutes for your first Quick Win.
+>
 > **What "Done" Looks Like:** You've set up at least **one recurring AI habit** (e.g., an AI Job Scout or Daily Learning Recap) and run at least one 10-minute Quick Win on a real task from your own to-do list, logging what worked in `docs/log.md`.
 
 Before you ever build a custom agent for a company, the single best way to build **AI intuition** is to use AI every day to make **your own life easier**.

@@ -12,6 +12,8 @@ timestamp: 2026-11-27T07:57:00-08:00
 >
 > **How You Apply It:** Every project you build (for your portfolio, a job, or a client) will use this exact folder layout, rule layering, GitHub sync, and OKF documentation—so hiring managers see pro-level engineering habits and your AI agents work at 10x speed.
 >
+> **Estimated Time:** ~45 minutes total (can be split into three 15-minute sessions).
+>
 > **What "Done" Looks Like:** You have a clean `projects/` root folder, understand Global vs. Project rules + GitHub portability, created your first OKF concept doc (`docs/my-first-agent-idea.md`), logged it in `docs/log.md`, and completed the **Two-Tool Handoff** between Antigravity and Claude Code.
 
 ---
@@ -129,12 +131,12 @@ All OKF files are just plain Markdown (`.md`) files inside your `docs/` folder:
 
 Your AI coach will walk you through each of these steps one by one right now:
 
-1. **Verify your root projects folder** (`~/projects` on Mac or `C:\Users\<name>\projects` on Windows).
-2. **Inspect this repo's live OKF files** (`docs/index.md`, `docs/log.md`, and your newly created `docs/my-profile.md`) so you can see how they connect.
-3. **Create your first OKF Concept Doc** (`docs/my-first-agent-idea.md`) using `templates/okf-concept-template.md`, brainstorming one annoying real-world task you'd love an agent to automate.
-4. **Register it** in `docs/index.md` and log your progress in `docs/log.md`.
-5. **Push to GitHub** (`git add`, `git commit`, `git push`) so your progress is safely backed up and portable.
-6. **The "Two-Tool Handoff" Challenge (Try Both Antigravity AND Claude Code!):**
+1. **Verify your root projects folder (~2 min):** `~/projects` on Mac or `C:\Users\<name>\projects` on Windows.
+2. **Inspect this repo's live OKF files (~5 min):** `docs/index.md`, `docs/log.md`, and your newly created `docs/my-profile.md` so you can see how they connect.
+3. **Create your first OKF Concept Doc (~10 min):** `docs/my-first-agent-idea.md` using `templates/okf-concept-template.md`, brainstorming one annoying real-world task you'd love an agent to automate.
+4. **Register it (~3 min):** Add a link in `docs/index.md` and log your progress in `docs/log.md`.
+5. **Push to GitHub (~2 min):** (`git add`, `git commit`, `git push`) so your progress is safely backed up and portable.
+6. **The "Two-Tool Handoff" Challenge (~10 min — Try Both Antigravity AND Claude Code!):**
    * Whichever tool you started in, wrap up your session by updating `docs/log.md`.
    * Open the **other** tool in this exact same `ai-bootcamp` folder (`claude` in your terminal for Claude Code, or open the folder in Antigravity) and paste:
      ```text

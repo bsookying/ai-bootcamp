@@ -12,7 +12,9 @@ timestamp: 2026-11-27T08:17:00-08:00
 >
 > **How You Apply It:** Drop your bootcamp docs + key articles into NotebookLM to generate Audio Overviews and Mind Maps, then prove mastery of each phase through the **Teach-It-Back Gate**, concrete **Phase Receipts (`proof/`)**, and **`python scripts/check_progress.py`**.
 >
-> **What "Done" Looks Like:** You've built your own free NotebookLM Study Notebook for this bootcamp, dropped a short 3-bullet reflection in `proof/phase1-notebooklm-notes.md`, and run `python scripts/check_progress.py` to see your live scorecard.
+> **Estimated Time:** ~5 minutes for Lab 0 (`AIBootcamp` Mind Map) + ~10 minutes per phase for the Teach-It-Back Gate & scorecard check.
+>
+> **What "Done" Looks Like:** You've built your own free NotebookLM Study Notebook for this bootcamp, dropped a short 3-bullet reflection in `proof/phase0-notebooklm-mindmap.md`, and run `python scripts/check_progress.py` to see your live scorecard.
 
 ---
 

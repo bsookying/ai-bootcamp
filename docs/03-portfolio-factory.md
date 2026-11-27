@@ -12,6 +12,8 @@ timestamp: 2026-11-27T07:29:00-08:00
 >
 > **How You Apply It:** You will ship 3 distinct, real-world agent repos—each packaged so a busy hiring manager or founder understands your impact in under 60 seconds.
 >
+> **Estimated Time:** ~2–4 weeks at 5–8 hours/week (~5–8 hours per portfolio project including evals, README, and a 60–90s demo video).
+>
 > **What "Done" Looks Like:** All 3 portfolio repos are live on your GitHub, each passes the **10-Point Portfolio Readiness Scorecard** below, and you've recorded a crisp 60–90 second demo video for each one.
 
 Here is the honest truth about breaking into AI without a traditional CS degree: **nobody cares about certificates—everybody cares about proof you can ship working, reliable systems.**

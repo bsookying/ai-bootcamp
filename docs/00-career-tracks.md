@@ -12,6 +12,8 @@ timestamp: 2026-11-27T07:26:00-08:00
 >
 > **How You Apply It:** Your choice here directly shapes your tech stack, the 3 portfolio projects you build in Phase 3, and how you position your experience to hiring managers, clients, or an audience.
 >
+> **Estimated Time:** ~15–20 minutes (5 min reading + 10 min Phase 0 chat with your AI coach).
+>
 > **What "Done" Looks Like:** You've completed the short Phase 0 interview with your AI coach and saved your personalized track, interests, and 3-project plan in `docs/my-profile.md`.
 
 "Breaking into AI" is way too vague—it's like saying "breaking into medicine." A surgeon, a pharmacist, and a health YouTuber all work in medicine, but they prepare completely differently.

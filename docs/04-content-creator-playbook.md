@@ -12,6 +12,8 @@ timestamp: 2026-11-27T07:30:00-08:00
 >
 > **How You Apply It:** After each bootcamp milestone, reuse your OKF `docs/log.md` and 60-second demo video to publish 1 honest, plain-English breakdown on LinkedIn, X, or YouTube.
 >
+> **Estimated Time:** ~15–20 minutes per milestone post (LinkedIn/X), or ~1–2 hours if recording a 5-minute YouTube walkthrough.
+>
 > **What "Done" Looks Like:** You've published at least 1–3 short build demos showing *what you built, what broke, and how you fixed it*—zero hype, pure proof of work.
 
 You don't need to quit your job or become a "tech influencer" to benefit from creating content.

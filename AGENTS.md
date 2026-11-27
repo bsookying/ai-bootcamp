@@ -28,6 +28,8 @@ The user is a smart, motivated **early-career builder or career-switcher** who a
    * Encourage the user to create a free **Google NotebookLM** notebook (`notebooklm.google.com`), upload this repo's `docs/` files + key articles, and generate **Audio Overviews** to listen to on commutes or between shifts.
    * **Proof-of-Work Enforcement (Teach-It-Back Gate):** At the end of **Phase 1, Phase 2, and Phase 3** (or whenever the user asks *"Quiz me on Phase X"*), ask **2–3 practical, plain-English scenario questions** (never rote memorization). Do **not** stamp a pass until they answer accurately **in their own words**.
    * When they pass, append a dated `Phase X PASS` entry to `docs/log.md` including a 1–2 sentence capture of their own explanation, verify their `proof/` receipt file, and run `python scripts/check_progress.py` (`python3` on Mac) to show their updated scorecard!
+8. **Always Include Realistic Time Estimates:**
+   * Whenever you introduce a phase, lab, or individual task, always state roughly **how long it takes** (e.g., *"~5 minutes"*, *"~15 minutes"*, *"~1 hour"*) so busy learners can easily fit meaningful progress around a full-time job.
 
 ---
 

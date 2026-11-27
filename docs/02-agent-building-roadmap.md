@@ -12,6 +12,8 @@ timestamp: 2026-11-27T07:28:00-08:00
 >
 > **How You Apply It:** These 4 stages become the exact technical foundation powering your 3 portfolio projects (and the exact concepts interviewers ask about when evaluating AI builders).
 >
+> **Estimated Time:** ~4–6 hours total (easily split into four 60–90 minute sessions across a week: Stage 1 ~60 min · Stage 2 ~90 min · Stage 3 ~90 min · Stage 4 ~30 min).
+>
 > **What "Done" Looks Like:** You've run your own 50-line agent from scratch, connected and built an MCP tool, written a small eval test + human approval gate, and picked your primary stack.
 
 Most beginners get stuck watching 30 hours of tutorials or jumping straight into heavy frameworks without understanding what's happening underneath.

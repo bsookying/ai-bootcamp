@@ -8,7 +8,7 @@ You don't need a computer science degree or prior terminal experience. You just 
 
 ## How to Start (Step-by-Step, Zero Assumptions)
 
-### Step 0 (Warm-Up Lab — 3 Minutes, Zero Code!): Map the Bootcamp in Google NotebookLM
+### Step 0 (Warm-Up Lab — ~5 min, Zero Code!): Map the Bootcamp in Google NotebookLM
 Before you even touch a terminal, let's build your **visual big-picture map** using **Google NotebookLM** (free with any Google account):
 
 1. Go to [notebooklm.google.com](https://notebooklm.google.com/) and click **Create new** → name your notebook **`AIBootcamp`**.
@@ -20,17 +20,17 @@ Before you even touch a terminal, let's build your **visual big-picture map** us
 
 ---
 
-### Step 1: Create Your Own Private or Public Copy on GitHub
+### Step 1 (~1 min): Create Your Own Private or Public Copy on GitHub
 Click the green **"Use this template"** button at the top right of this GitHub page → **"Create a new repository"** → name it `ai-bootcamp` (Private or Public—your choice!).
 * **Why do this first?** It gives you *your own* clean copy where you can save your personal profile, learning journal, and projects without mixing them with anyone else's.
 
-### Step 2: Download It & Open the Folder in Antigravity (or Claude Code)
+### Step 2 (~3 min): Download It & Open the Folder in Antigravity (or Claude Code)
 New to opening folders or using a terminal? No worries—here is the exact click-by-click path:
-1. **Download ("clone") your new repo** using the quick copy-paste commands in [First-Time Setup & Portability](#first-time-setup--portability) right below (takes ~30 seconds).
-2. **Open that folder in Antigravity:** Launch **Antigravity** → click **File → Open Folder** → select your new `ai-bootcamp` folder inside `projects/`.
+1. **Download ("clone") your new repo** using the quick copy-paste commands in [First-Time Setup & Portability](#first-time-setup--portability) right below (~2 min).
+2. **Open that folder in Antigravity:** Launch **Antigravity** → click **File → Open Folder** → select your new `ai-bootcamp` folder inside `projects/` (~1 min).
    * *(Or if you want to start in **Claude Code**: inside that same terminal window where you ran `cd ai-bootcamp`, simply type `claude` and press Enter.)*
 
-### Step 3: Paste Your First Prompt (Here's What Will Happen)
+### Step 3 (~5 min): Paste Your First Prompt (Here's What Will Happen)
 Before you paste anything, here is **what this prompt does** and **what you should expect to see**:
 * **What it does:** It tells Antigravity (or Claude Code) to read our coaching manual (`AGENTS.md`) and switch into **Bootcamp Coach Mode**—plain English, high context, zero jargon.
 * **Expected result:** Your AI coach will greet you, briefly explain the main AI career lanes (**Full-Time Job Stability**, **Freelancing**, **Content Creation**, or **Hybrid**), and ask you **1–2 simple questions at a time** (never a giant intimidating survey). By the end of a relaxed 5-minute chat, it will automatically create your personalized plan in `docs/my-profile.md` and walk you smoothly into Phase 1.
@@ -47,14 +47,14 @@ Read AGENTS.md and start my AI Bootcamp from Phase 0.
 
 This bootcamp is organized into **4 clear phases** (plus **Everyday AI Habits**) so you never feel lost or stuck in "tutorial hell":
 
-| Phase | Focus | What You Walk Away With |
-| :--- | :--- | :--- |
-| **Phase 0** | **Pick Your Lane & Day-0 Glossary** | Clarity on your track (**Full-Time Job**, **Freelancing**, **Content Creation**, or **Hybrid**) saved in `docs/my-profile.md`, plus plain-English 5-part cards for `.env`, Git, APIs, MCP, and more ([`docs/00b-setup-and-glossary.md`](./docs/00b-setup-and-glossary.md)). |
-| **Phase 1** | **Folders, AI Rules, Portability & OKF** | A clean `projects/` setup, **Global vs. Project Rules**, **GitHub portability** (switch computers in 3 commands), **OKF** AI-efficient docs, and a live **Antigravity ↔ Claude Code handoff**. |
-| **Phase 2** | **How Agents Actually Work** | Hands-on mastery of the real building blocks: a **50-line agent from scratch** (no black-box magic), **MCP (Model Context Protocol)** tools, and the **Production Trio** (Evals, Guardrails, Tracing). |
-| **Phase 3** | **The Portfolio Factory** | **3 real-world portfolio projects** (not generic "chat with a PDF" clones), graded against a **10-Point Portfolio Readiness Scorecard** with demo videos, diagrams, and eval metrics. |
-| **Bonus** | **Everyday AI Habits & Productivity** | Practical daily playbooks + **recurring AI tasks** (like a scheduled Gemini AI Job Scout & morning learning recap) to build real AI habits every day ([`docs/05-ai-personal-productivity.md`](./docs/05-ai-personal-productivity.md)). |
-| **Mastery** | **NotebookLM & Proof of Work** | Turn your docs into commute-friendly **Google NotebookLM** podcasts, pass the **Teach-It-Back Gate** in your own words, save `proof/` receipts, and run `python scripts/check_progress.py` ([`docs/06-notebooklm-and-proof-of-work.md`](./docs/06-notebooklm-and-proof-of-work.md)). |
+| Phase | Focus | Est. Time | What You Walk Away With |
+| :--- | :--- | :--- | :--- |
+| **Phase 0** | **Pick Your Lane & Day-0 Glossary** | **~20 min** | Clarity on your track (**Full-Time Job**, **Freelancing**, **Content Creation**, or **Hybrid**) saved in `docs/my-profile.md`, plus plain-English 5-part cards for `.env`, Git, APIs, MCP, and more ([`docs/00b-setup-and-glossary.md`](./docs/00b-setup-and-glossary.md)). |
+| **Phase 1** | **Folders, AI Rules, Portability & OKF** | **~45 min** | A clean `projects/` setup, **Global vs. Project Rules**, **GitHub portability** (switch computers in 3 commands), **OKF** AI-efficient docs, and a live **Antigravity ↔ Claude Code handoff**. |
+| **Phase 2** | **How Agents Actually Work** | **~4–6 hrs** *(split over 1 wk)* | Hands-on mastery of the real building blocks: a **50-line agent from scratch** (no black-box magic), **MCP (Model Context Protocol)** tools, and the **Production Trio** (Evals, Guardrails, Tracing). |
+| **Phase 3** | **The Portfolio Factory** | **~2–4 wks** *(5–8 hrs/wk)* | **3 real-world portfolio projects** (not generic "chat with a PDF" clones), graded against a **10-Point Portfolio Readiness Scorecard** with demo videos, diagrams, and eval metrics. |
+| **Bonus** | **Everyday AI Habits & Productivity** | **~15 min setup** | Practical daily playbooks + **recurring AI tasks** (like a scheduled Gemini AI Job Scout & morning learning recap) to build real AI habits every day ([`docs/05-ai-personal-productivity.md`](./docs/05-ai-personal-productivity.md)). |
+| **Mastery** | **NotebookLM & Proof of Work** | **~10 min / phase** | Turn your docs into commute-friendly **Google NotebookLM** podcasts, pass the **Teach-It-Back Gate** in your own words, save `proof/` receipts, and run `python scripts/check_progress.py` ([`docs/06-notebooklm-and-proof-of-work.md`](./docs/06-notebooklm-and-proof-of-work.md)). |
 
 ---
 
