@@ -6,7 +6,8 @@
 * [Phase 2 — Core AI Agent Building Roadmap](./02-agent-building-roadmap.md) - The 4-stage hands-on sequence: 50-line agent from scratch, MCP, Evals/Guardrails/Tracing, and choosing one stack
 * [Phase 3 — The Portfolio Factory](./03-portfolio-factory.md) - 3 real-world portfolio projects, packaging tips, and the 10-Point Portfolio Readiness Scorecard
 * [Optional — Content Creator & Build-in-Public Playbook](./04-content-creator-playbook.md) - How sharing your builds on LinkedIn, X, or YouTube accelerates either a job search or client work
-* [Everyday AI — Personal Productivity Playbook](./05-ai-personal-productivity.md) - Copy-paste playbooks for learning faster, job-search prep, life admin, and spotting tasks ready to turn into agents
+* [Everyday AI — Personal Productivity Playbook](./05-ai-personal-productivity.md) - Copy-paste playbooks for learning faster, job-search prep, life admin, daily recurring AI habits, and spotting tasks ready to turn into agents
+* [Mastering Topics With Google NotebookLM & Proof of Work](./06-notebooklm-and-proof-of-work.md) - Turn your docs into NotebookLM Audio Overview podcasts + verify real mastery with the Teach-It-Back Gate, `proof/` receipts, and `scripts/check_progress.py`
 
 # Personal Workspace & Logs
 

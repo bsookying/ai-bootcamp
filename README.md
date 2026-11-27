@@ -42,6 +42,7 @@ This bootcamp is organized into **4 clear phases** (plus **Everyday AI Habits**)
 | **Phase 2** | **How Agents Actually Work** | Hands-on mastery of the real building blocks: a **50-line agent from scratch** (no black-box magic), **MCP (Model Context Protocol)** tools, and the **Production Trio** (Evals, Guardrails, Tracing). |
 | **Phase 3** | **The Portfolio Factory** | **3 real-world portfolio projects** (not generic "chat with a PDF" clones), graded against a **10-Point Portfolio Readiness Scorecard** with demo videos, diagrams, and eval metrics. |
 | **Bonus** | **Everyday AI Habits & Productivity** | Practical daily playbooks + **recurring AI tasks** (like a scheduled Gemini AI Job Scout & morning learning recap) to build real AI habits every day ([`docs/05-ai-personal-productivity.md`](./docs/05-ai-personal-productivity.md)). |
+| **Mastery** | **NotebookLM & Proof of Work** | Turn your docs into commute-friendly **Google NotebookLM** podcasts, pass the **Teach-It-Back Gate** in your own words, save `proof/` receipts, and run `python scripts/check_progress.py` ([`docs/06-notebooklm-and-proof-of-work.md`](./docs/06-notebooklm-and-proof-of-work.md)). |
 
 ---
 
@@ -64,6 +65,8 @@ This repo solves all three by combining **guided hands-on building** with **Open
 * [`docs/index.md`](./docs/index.md) — Progressive-disclosure map of all bootcamp guides (OKF format).
 * [`docs/log.md`](./docs/log.md) — Your chronological learning & build journal.
 * [`templates/`](./templates/) — Ready-to-use starter files for OKF concept docs, your personal profile, and recruiter-ready project READMEs.
+* [`proof/`](./proof/) — Tangible receipts proving you completed each phase (NotebookLM takeaways, real agent run logs, live portfolio links).
+* [`scripts/check_progress.py`](./scripts/check_progress.py) — Automated Python progress checker that verifies your OKF docs, `.env` safety, and phase receipts into a live scorecard.
 * [`projects/`](./projects/) — Where your hands-on labs and portfolio projects live.
 
 ---

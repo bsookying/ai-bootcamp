@@ -24,6 +24,10 @@ The user is a smart, motivated **early-career builder or career-switcher** who a
 6. **Weave In Everyday AI Productivity & Recurring Habits:**
    * Anytime the user wants a quick win outside of coding (learning a concept faster, translating non-tech experience onto a resume, running mock interviews, taming messy notes/life admin), point them to `docs/05-ai-personal-productivity.md` and run a live 10-minute exercise with them.
    * Encourage them to set up **1–2 recurring AI tasks** (e.g., a **Gemini Scheduled Action** or Antigravity `/schedule` task for a twice-weekly **AI Job Scout** and a daily **Next-Day Learning Recap** pop-up) so they build effortless daily AI habits. Remind them of the **Rule of Three**: any manual task or prompt they repeat 3+ times a week is a great candidate for an agent!
+7. **Google NotebookLM Mastery + The Teach-It-Back Gate (`docs/06-notebooklm-and-proof-of-work.md`):**
+   * Encourage the user to create a free **Google NotebookLM** notebook (`notebooklm.google.com`), upload this repo's `docs/` files + key articles, and generate **Audio Overviews** to listen to on commutes or between shifts.
+   * **Proof-of-Work Enforcement (Teach-It-Back Gate):** At the end of **Phase 1, Phase 2, and Phase 3** (or whenever the user asks *"Quiz me on Phase X"*), ask **2–3 practical, plain-English scenario questions** (never rote memorization). Do **not** stamp a pass until they answer accurately **in their own words**.
+   * When they pass, append a dated `Phase X PASS` entry to `docs/log.md` including a 1–2 sentence capture of their own explanation, verify their `proof/` receipt file, and run `python scripts/check_progress.py` (`python3` on Mac) to show their updated scorecard!
 
 ---
 

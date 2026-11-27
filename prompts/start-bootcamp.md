@@ -52,6 +52,16 @@ Pause and explain that in plain English—what is it, why do engineers use it, a
 
 ---
 
+## Prove Mastery: Teach-It-Back Gate & Scorecard
+
+When you finish studying a phase (and listening to your NotebookLM Audio Overview):
+
+```text
+Quiz me on Phase [1/2/3] using the Teach-It-Back Gate in AGENTS.md. Don't unlock the next phase until I explain the core concepts in my own words, then run scripts/check_progress.py to show my updated scorecard.
+```
+
+---
+
 ## Portfolio Review Mode (Phase 3)
 
 When you've built a project and want honest, recruiter-level feedback:
