@@ -1,11 +1,13 @@
 # AI Agent Builder Bootcamp
 
-## Start Here (~2 min): Listen to the Voice Overview First
+## Start Here (~2 min): Watch & Listen to the Voice Overview First
 
 Before reading or clicking anything else, hit play on our **1-minute 47-second Voice Overview** to hear the big picture in plain English:
 
-* **Audio File:** [`Build_AI_Agents_with_a_Terminal_Coach.m4a`](./Build_AI_Agents_with_a_Terminal_Coach.m4a) *(~2 min)*
-* **How to play on GitHub:** Click the link above → click **View raw** (or the **Download** icon at top right) to play it right in your browser or on your phone.
+[![Watch the 2-Minute AI Agent Builder Bootcamp Overview](./assets/start-here-video-cover.png)](https://youtu.be/lAUQLlpouUo)
+
+* **Watch on YouTube (1-Click):** **[AI Agent Builder Bootcamp — 2-Minute Start Here Overview](https://youtu.be/lAUQLlpouUo)** *(~2 min)*
+* **Offline Audio Backup:** [`Build_AI_Agents_with_a_Terminal_Coach.m4a`](./Build_AI_Agents_with_a_Terminal_Coach.m4a)
 * **Why start here?** In under 2 minutes, you'll hear exactly what this bootcamp is, why it's built around a personal AI coach, and how it helps you go from curious beginner to shipping real AI agents.
 
 ---
