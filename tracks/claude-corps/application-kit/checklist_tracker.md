@@ -25,18 +25,20 @@
 ---
 
 ## Step 3: Experience Checkboxes (Be Honest & Back Everything Up!)
-On the form, you'll check all that apply across three areas:
-- [ ] **Community, nonprofit, or public-interest work** you've done.
-- [ ] **What you've built:**
-  - [ ] Site / Dashboard *(Lab 4 — live GitHub Pages URL)*
-  - [ ] Automation *(Lab 5 — Google Forms/Sheets alert workflow)*
-  - [ ] AI project *(Lab 1 — Inbox Triage & Human-in-the-Loop Audit)*
-  - [ ] How-to guide *(Lab 5 — 1-page Staff How-To Guide)*
-- [ ] **Tools you're comfortable using:**
+On the form, you'll check all that apply across three areas (plus pick up to **3 host-org domains** that interest you most, such as *Food security and nutrition*, *Education*, *Civic technology*, or *Workforce development*):
+- [ ] **Community, nonprofit, or public-interest work** you've done (volunteering 6+ months, service program, mutual aid, student/community leadership).
+- [ ] **What you've built (in any context):**
+  - [ ] Website, app, or script that other people used *(Lab 3 & Lab 4)*
+  - [ ] Automation, bot, or workflow that saved someone time *(Lab 5A)*
+  - [ ] Dashboard, tracker, or reporting tool *(Lab 4 — live GitHub Pages URL)*
+  - [ ] Project using Claude or another AI model *(Lab 1 — Inbox Triage & HITL Audit)*
+  - [ ] Course, training, or how-to guide with a technical component *(Lab 5B — 1-page Staff Runbook)*
+- [ ] **Tools you're comfortable using** *(bar: "you could open a file and start working without a tutorial")*:
+  - [ ] Python *(Lab 3 — Google Colab CSV cleaner)*
   - [ ] SQL *(Lab 2 — SQLite donor & distribution queries)*
-  - [ ] Python *(Lab 3 — Google Colab CSV data cleaner)*
-  - [ ] HTML *(Lab 4 — Nonprofit Impact Dashboard)*
-  - [ ] No-code tools *(Lab 5 — Google Forms/Sheets/Apps Script or Make/Zapier)*
+  - [ ] HTML / CSS *(Lab 4 — Nonprofit Impact Dashboard)*
+  - [ ] Google Apps Script or a no-code tool *(Lab 5 — Forms/Sheets/Apps Script or Zapier/Make)*
+  - [ ] *(Optional bonus from job post)* Hands-on time with agent frameworks or evals *(ai-bootcamp Phase 2!)*
 
 ---
 

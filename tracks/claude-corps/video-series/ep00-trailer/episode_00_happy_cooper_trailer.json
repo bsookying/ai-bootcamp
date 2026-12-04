@@ -1,35 +1,35 @@
 {
   "episode_id": "ep00_road_to_claude_corps_trailer",
-  "title": "Road to Claude Corps: Follow Happy Cooper's 4-Week AI Sprint (Start Here!)",
+  "title": "Road to Claude Corps: I'm Happy Cooper — Breaking Into AI by Doing (Episode 0)",
   "channel": "Learn AI with Happy (@learnaiwithhappy)",
   "default_voice": "en-US-Chirp3-HD-Puck",
   "thumbnail": {
     "filename": "ep00_road_to_claude_corps_thumbnail_1280x720.png",
     "accent": "#38BDF8",
-    "badge_big": "4 WKS",
-    "kicker": "ROAD TO CLAUDE CORPS",
-    "headline": "BREAK INTO AI BY DOING.",
+    "badge_big": "EP 0",
+    "kicker": "HAPPY COOPER  •  ROAD TO CLAUDE CORPS",
+    "headline": "PROVING IT IN PUBLIC.",
     "cards": [
-      { "label": "Happy Cooper", "accent": "#F59E0B" },
-      { "label": "6 Free Labs", "accent": "#38BDF8" },
-      { "label": "AGY AI Coach", "accent": "#22C55E" },
+      { "label": "Build & Ship", "accent": "#38BDF8" },
+      { "label": "Teach Clearly", "accent": "#22C55E" },
+      { "label": "6 Free Labs", "accent": "#F59E0B" },
       { "label": "$85K Fellowship", "accent": "#A855F7" }
     ],
-    "footer": "100% FREE GITHUB TEMPLATE  •  @learnaiwithhappy"
+    "footer": "FREE GITHUB TEMPLATE  •  @learnaiwithhappy"
   },
   "stepper": [
-    "1. Meet Happy",
-    "2. The Sprint",
-    "3. AI Coach",
-    "4. Show Work"
+    "1. Why I'm Doing This",
+    "2. The Utility Player",
+    "3. My 4-Week Sprint",
+    "4. Build With Me"
   ],
   "beats": [
     {
       "id": "01_meet_happy",
       "step_idx": 0,
-      "badge": "EPISODE 0  •  ROAD TO CLAUDE CORPS",
-      "title": "Meet Happy Cooper.",
-      "subtitle": "4 weeks breaking into AI by doing—zero coding background, $0 paid tools.",
+      "badge": "EPISODE 0  •  HAPPY COOPER'S JOURNEY",
+      "title": "I'm Happy Cooper.",
+      "subtitle": "Messing around with AI turned into a mission—now I'm putting in the work in public.",
       "accent": "#F59E0B",
       "shots": [
         {
@@ -39,14 +39,14 @@
           "weight": 1.0
         }
       ],
-      "narration": "Most people trying to break into AI spend months watching videos—and still have nothing real to show for it. This series is different. Over the next four weeks, you're going to follow Happy Cooper—starting with zero coding background and zero paid tools—as he prepares by doing for Anthropic and CodePath's Claude Corps: a paid, twelve-month nonprofit AI fellowship."
+      "narration": "Hey, I'm Happy Cooper. I've been messing around with AI on my own for a while now, and honestly, I fell in love with it. I know I want to be in the AI industry sooner or later—and recently I heard about a program that could completely jump-start my career: Anthropic and CodePath's Claude Corps."
     },
     {
       "id": "02_claude_corps_stakes",
-      "step_idx": 0,
-      "badge": "ANTHROPIC × CODEPATH  •  COHORT 3",
-      "title": "$85,000 Paid Fellowship. No CS Degree.",
-      "subtitle": "700 fellows starting August 2027 — rolling deadline February 28, 2027.",
+      "step_idx": 1,
+      "badge": "ANTHROPIC × CODEPATH  •  UTILITY PLAYERS",
+      "title": "Build. Teach. Scope. Translate.",
+      "subtitle": "A $85K, 12-month nonprofit AI fellowship — slim odds, real work.",
       "accent": "#38BDF8",
       "shots": [
         {
@@ -56,14 +56,14 @@
           "weight": 1.0
         }
       ],
-      "narration": "Claude Corps isn't looking for computer science PhDs. They're looking for people who already use AI in real life, care about their community, and know when a human needs to stay in the loop. And the best part? You don't just have to watch Happy do this—every single lab, dataset, and prompt he uses is free on GitHub so you can build right alongside him."
+      "narration": "Claude Corps places seven hundred early-career fellows inside nonprofits and public-interest organizations for a year—eighty-five thousand dollars plus benefits, no CS degree required. They're looking for utility players who can build with Claude, explain technical tools to non-technical rooms, write runbooks that survive after they leave, and say 'we shouldn't build that' when it's true. I know my chances are slim. So instead of just sending a flat resume, I'm using this channel to prove to Anthropic—and to myself—that I'm ready to do the work and help others along the way."
     },
     {
       "id": "03_four_week_sprint",
-      "step_idx": 1,
-      "badge": "6 REAL LABS  •  HARBORLIGHT PANTRY",
-      "title": "The 4-Week Hands-On Sprint.",
-      "subtitle": "Certs, HITL audit, browser SQL, Colab Python, live dashboard, automation & mock take-home.",
+      "step_idx": 2,
+      "badge": "MY 4-WEEK SPRINT  •  OPEN A FILE WITHOUT A TUTORIAL",
+      "title": "6 Real Nonprofit Labs. Zero Paid Tools.",
+      "subtitle": "AI Fluency, SQL, Python, HTML/CSS, Google Apps Script, Runbooks & Mock Take-Home.",
       "accent": "#22C55E",
       "shots": [
         {
@@ -73,14 +73,14 @@
           "weight": 1.0
         }
       ],
-      "narration": "Every lab puts Happy inside a realistic neighborhood food pantry with messy spreadsheets and real-world traps. In Week One, he earns both free Anthropic Academy certificates and audits where AI fails on safety and privacy. Week Two: real SQL and Python right in the browser. Week Three: he ships a live public impact dashboard, a no-code intake alert, and a plain-English staff guide. And Week Four: a timed ninety-minute mock take-home and interview prep—before hitting submit early."
+      "narration": "The application asks which tools you can actually open a file in and start working without a tutorial: Python, SQL, HTML, and Google Apps Script or no-code tools. So over the next four weeks, I'm learning all of them by doing six realistic food-pantry labs. Week One: earning both free Anthropic Academy certificates and catching safety and privacy traps in a messy inbox. Week Two: browser SQL and Colab Python. Week Three: shipping a live GitHub Pages dashboard, an intake automation, and a runbook a non-technical staffer can own. And Week Four: a timed ninety-minute mock take-home."
     },
     {
       "id": "04_agy_coach",
       "step_idx": 2,
-      "badge": "NOTEBOOKLM + ANTIGRAVITY COACH",
-      "title": "Your Personal Plain-English AI Coach.",
-      "subtitle": "One step at a time, zero spoilers, real-world 'Why' before 'How'.",
+      "badge": "COACHABLE  •  NOTEBOOKLM + ANTIGRAVITY",
+      "title": "How I'm Training Myself Every Day.",
+      "subtitle": "Mind Maps & commute podcasts + a Socratic AI coach that won't spoil the traps.",
       "accent": "#38BDF8",
       "shots": [
         {
@@ -90,14 +90,14 @@
           "weight": 1.0
         }
       ],
-      "narration": "Happy isn't grinding alone. This repo turns Antigravity into a personal, plain-English AI coach. Drop the guides into Google NotebookLM for a Mind Map and commute audio, then open Antigravity—where your coach walks you one small step at a time, explains why every skill matters in real jobs, and refuses to spoil the traps or write your essays for you."
+      "narration": "Claude Corps also looks for people who take initiative without someone tracking them—and stay coachable. So I built a system: I drop every guide into Google NotebookLM for Mind Maps and commute podcasts, then open my repo inside Antigravity, where an AI coach walks me one step at a time, explains the real-world why, and refuses to spoil the traps or write my essays for me."
     },
     {
       "id": "05_show_your_work",
       "step_idx": 3,
-      "badge": "ACCOUNTABILITY  •  PROVE IT",
-      "title": "Show Your Work & Keep Growing.",
-      "subtitle": "GitHub Progress Issue + check_progress.py + Phases 2–3 Agents & MCP.",
+      "badge": "SHOW YOUR WORK  •  HONEST RECEIPTS",
+      "title": "Every Mistake, Receipt & Sign-Off in Public.",
+      "subtitle": "GitHub Progress Tracker + check_progress.py + Phases 2–3 Agents & Evals.",
       "accent": "#F59E0B",
       "shots": [
         {
@@ -107,13 +107,13 @@
           "weight": 1.0
         }
       ],
-      "narration": "Nothing counts until you show your work. You click Use this template to get your own private copy, open one Progress Tracker Issue, upload your screenshots and honest what-AI-got-wrong notes, and run the built-in scorecard script. And once you submit your application, the exact same repo carries you straight into building AI agents and MCP tools."
+      "narration": "Every week I'm logging my proof of work—what worked, what broke, and what I'd do differently—inside a GitHub Progress Tracker Issue, running the built-in scorecard script, and getting a mentor to check my work. And win or lose on the fellowship, this exact same repo takes me straight into building AI agents, MCP tools, and evaluation harnesses next."
     },
     {
       "id": "06_start_now",
       "step_idx": 3,
-      "badge": "JOIN HAPPY COOPER  •  WEEK 1 STARTS NOW",
-      "title": "3 Minutes to Launch Your Sprint.",
+      "badge": "COME BUILD WITH ME  •  EPISODE 1 NEXT",
+      "title": "Let's See Where the Work Leads.",
       "subtitle": "github.com/bsookying/ai-bootcamp",
       "accent": "#22C55E",
       "shots": [
@@ -124,7 +124,7 @@
           "weight": 1.0
         }
       ],
-      "narration": "Ready to stop watching and start building? Grab the free template repo linked below, open it in Antigravity, paste the kickoff prompt, and join Happy Cooper in Week One. Let's get to work."
+      "narration": "I don't know if I'll land a spot in Cohort Three—but I know putting in the work is the only way to find out, and I'm going to share everything I learn so you can break into AI right alongside me. Grab the free GitHub template below, and I'll see you in Episode One."
     }
   ]
 }

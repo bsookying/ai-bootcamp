@@ -79,15 +79,15 @@ PLATES: dict[str, str] = {
     "plate_01_meet_happy.png": wrap(
         """
         <div class="frame" style="justify-content:center; align-items:center; text-align:center; gap:36px;">
-          <div class="pill amber">EPISODE 0  •  NEW YOUTUBE SERIES</div>
-          <h1 style="font-size:92px;">Road to <span class="accent">Claude Corps</span></h1>
-          <p class="sub" style="font-size:38px; max-width:1280px;">
-            Follow <strong style="color:#fff;">Happy Cooper</strong>: 4 weeks breaking into AI <span class="amber-text">by doing</span>—from zero coding background to a real portfolio and fellowship application.
+          <div class="pill amber">EPISODE 0  •  HAPPY COOPER'S STORY</div>
+          <h1 style="font-size:90px;">Road to <span class="accent">Claude Corps</span></h1>
+          <p class="sub" style="font-size:36px; max-width:1320px;">
+            I'm <strong style="color:#fff;">Happy Cooper</strong>. I love AI, I know the odds are slim—so I'm <span class="amber-text">putting in the work in public</span> to prove I'm ready and help you break in too.
           </p>
           <div style="display:flex; gap:24px; margin-top:16px;">
-            <div class="card" style="padding:22px 34px; border-color:rgba(56,189,248,0.45);"><div style="font-size:28px; font-weight:700; color:#7dd3fc;">$0 Paid Tools</div></div>
-            <div class="card" style="padding:22px 34px; border-color:rgba(34,197,94,0.45);"><div style="font-size:28px; font-weight:700; color:#86efac;">Zero Coding Required</div></div>
-            <div class="card" style="padding:22px 34px; border-color:rgba(245,158,11,0.45);"><div style="font-size:28px; font-weight:700; color:#fcd34d;">100% Open-Source Labs</div></div>
+            <div class="card" style="padding:22px 34px; border-color:rgba(56,189,248,0.45);"><div style="font-size:28px; font-weight:700; color:#7dd3fc;">Build &amp; Ship</div></div>
+            <div class="card" style="padding:22px 34px; border-color:rgba(34,197,94,0.45);"><div style="font-size:28px; font-weight:700; color:#86efac;">Teach &amp; Hand Off</div></div>
+            <div class="card" style="padding:22px 34px; border-color:rgba(245,158,11,0.45);"><div style="font-size:28px; font-weight:700; color:#fcd34d;">100% Free Open Labs</div></div>
           </div>
         </div>
         """
@@ -96,9 +96,9 @@ PLATES: dict[str, str] = {
         """
         <div class="frame">
           <div style="display:flex; flex-direction:column; gap:18px;">
-            <div class="pill">THE OPPORTUNITY  •  ANTHROPIC × CODEPATH</div>
-            <h2>Why <span class="accent">Claude Corps</span> (Cohort 3)?</h2>
-            <p class="sub">A 12-month, full-time paid fellowship placing early-career builders at nonprofits across the US—built for people who show up and use AI responsibly.</p>
+            <div class="pill">ANTHROPIC × CODEPATH  •  COHORT 3</div>
+            <h2>Wanted: <span class="accent">Utility Players</span></h2>
+            <p class="sub">People who can <strong>build, teach, scope, and translate</strong> inside nonprofits—and leave behind tools that keep running after they're gone.</p>
           </div>
           <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:26px;">
             <div class="card" style="border-color:rgba(34,197,94,0.5);">
