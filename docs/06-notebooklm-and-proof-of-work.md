@@ -42,6 +42,34 @@ Create `proof/phase0-notebooklm-mindmap.md` and jot down 3 quick bullets in your
 
 ---
 
+### Level-Up Setup (~5 min, Optional): Connect Antigravity Directly to Google Gemini Notebook (Read & Write!)
+
+Once you're comfortable in the browser, you can wire **Antigravity** directly into **Google Gemini Notebook *(formerly NotebookLM)*** using the open-source **`notebooklm-mcp-cli`** (`nlm` CLI + MCP server).
+
+* **Why do this?** Instead of manually copying and pasting files into your browser every week, your AI coach gets **direct read AND write access** to your notebooks. You can simply tell Antigravity:
+  * *"Create my `AIBootcamp` notebook and upload `README.md`, `docs/my-profile.md`, and my Week 1 notes."*
+  * *"Generate a Mind Map and commute Audio Overview from my Week 2 SQL/Python labs."*
+  * *"Query my notebook and quiz me on what I haven't mastered yet."*
+* **Bonus:** This is also your first real-world taste of **MCP (Model Context Protocol)** in action before Phase 2!
+
+#### 3-Step Setup (Windows & Mac)
+1. **Install the CLI + MCP bridge:**
+   ```bash
+   pip install notebooklm-mcp-cli
+   ```
+2. **Sign in once via your browser** *(run this yourself in PowerShell or Terminal—never let an AI agent run login for you)*:
+   ```bash
+   nlm login
+   ```
+3. **Wire it into Antigravity automatically:**
+   ```bash
+   nlm setup add antigravity
+   nlm doctor
+   ```
+   *(Verify with `nlm login --check` and `nlm notebook list`. Once `nlm doctor` is green, restart Antigravity and your coach can read, write, query, and generate Studio artifacts in your Gemini Notebook on command!)*
+
+---
+
 ## Part 2: The 3-Layer Proof-of-Work System
 
 We don't do fake `[x] I read this` checkboxes. Every phase produces **real, verifiable proof** committed to your GitHub repo:

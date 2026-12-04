@@ -1,6 +1,7 @@
 # Directory Update Log
 
 ## 2026-12-03
+* **Gemini Notebook Read/Write MCP Setup & Episode 0 Trailer Assets**: Added the optional 5-minute **`notebooklm-mcp-cli` (`nlm` CLI + `nlm setup add antigravity`)** read/write bridge setup to `docs/06-notebooklm-and-proof-of-work.md` and `AGENTS.md`, added `scripts/nlm_login.bat` for Windows 1-click auth, refreshed `assets/start-here-video-cover.png`, and added Episode 0 (*Road to Claude Corps — Happy Cooper Trailer*) studio plates & spec under `tracks/claude-corps/video-series/ep00-trailer/`.
 * **Consolidated 4-Week Claude Corps Fellowship Sprint (`tracks/claude-corps/`)**: Merged the standalone beginner-friendly Claude Corps Cohort 3 hands-on lab curriculum into `ai-bootcamp` as a dedicated fast-track specialization—including 6 realistic nonprofit labs (*Harborlight Community Pantry* messy CSVs + pre-built `harborlight_pantry.db`), real-world *"Why You're Learning This"* context per week, `AGY_COACH_PROMPT.md`, `MENTOR_GUIDE.md`, `.github/ISSUE_TEMPLATE/4-week-progress-tracker.md`, `submissions/` `PROOF_OF_WORK.md` templates, Cohort 3 Application/Interview Kit, and `--claude-corps` scorecard support in `scripts/check_progress.py`.
 
 ## 2026-11-27
