@@ -81,6 +81,7 @@ This bootcamp is organized into **4 clear phases** (plus **Everyday AI Habits**)
 | **Phase 3** | **The Portfolio Factory** | **~2–4 wks** *(5–8 hrs/wk)* | **3 real-world portfolio projects** (not generic "chat with a PDF" clones), graded against a **10-Point Portfolio Readiness Scorecard** with demo videos, diagrams, and eval metrics. |
 | **Bonus** | **Everyday AI Habits & Productivity** | **~15 min setup** | Practical daily playbooks + **recurring AI tasks** (like a scheduled Gemini AI Job Scout & morning learning recap) to build real AI habits every day ([`docs/05-ai-personal-productivity.md`](./docs/05-ai-personal-productivity.md)). |
 | **Mastery** | **NotebookLM & Proof of Work** | **~10 min / phase** | Turn your docs into commute-friendly **Google NotebookLM** podcasts, pass the **Teach-It-Back Gate** in your own words, save `proof/` receipts, and run `python scripts/check_progress.py` ([`docs/06-notebooklm-and-proof-of-work.md`](./docs/06-notebooklm-and-proof-of-work.md)). |
+| **Fast Track** | **4-Week Claude Corps Fellowship Sprint** | **4 wks** *(8–10 hrs/wk)* | 100% free, zero-install hands-on sprint for **Claude Corps Cohort 3** (deadline Feb 28, 2027): 6 realistic nonprofit labs (AI Fluency/HITL, SQL, Python/Colab, HTML/GitHub Pages Dashboard, No-Code Automation, 90-Min Mock Take-Home), Application Kit, Mentor Guide, and GitHub Progress Issue ([`tracks/claude-corps/`](./tracks/claude-corps/README.md)). |
 
 ---
 
@@ -105,7 +106,8 @@ This repo solves all three by combining **guided hands-on building** with **Open
 * [`docs/log.md`](./docs/log.md) — Your chronological learning & build journal.
 * [`templates/`](./templates/) — Ready-to-use starter files for OKF concept docs, your personal profile, and recruiter-ready project READMEs.
 * [`proof/`](./proof/) — Tangible receipts proving you completed each phase (NotebookLM takeaways, real agent run logs, live portfolio links).
-* [`scripts/check_progress.py`](./scripts/check_progress.py) — Automated Python progress checker that verifies your OKF docs, `.env` safety, and phase receipts into a live scorecard.
+* [`scripts/check_progress.py`](./scripts/check_progress.py) — Automated Python progress checker that verifies your OKF docs, `.env` safety, phase receipts, and Claude Corps lab submissions (`--claude-corps`).
+* [`tracks/claude-corps/`](./tracks/claude-corps/README.md) — **4-Week Claude Corps Fellowship Sprint** (6 hands-on nonprofit labs, real messy CSV & SQLite datasets, `AGY_COACH_PROMPT.md`, `MENTOR_GUIDE.md`, `submissions/` proof-of-work templates, and Cohort 3 Application/Interview Kit).
 * [`projects/`](./projects/) — Where your hands-on labs and portfolio projects live.
 
 ---

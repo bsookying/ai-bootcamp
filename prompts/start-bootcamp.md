@@ -22,6 +22,16 @@ Read AGENTS.md and start my AI Bootcamp from Phase 0.
 
 ---
 
+## Fast-Track Option: Start the 4-Week Claude Corps Fellowship Sprint
+
+Preparing for the **Claude Corps Cohort 3** fellowship (rolling deadline **Feb 28, 2027**)? Paste this one-liner (or the full Socratic coach prompt in [`tracks/claude-corps/AGY_COACH_PROMPT.md`](../tracks/claude-corps/AGY_COACH_PROMPT.md)):
+
+```text
+Read AGENTS.md and start my 4-Week Claude Corps Sprint.
+```
+
+---
+
 ## Returning Session (or Switching Between Antigravity & Claude Code!)
 
 Next time you open a fresh chat—or when you switch from Antigravity to Claude Code (or vice versa) in the same folder:

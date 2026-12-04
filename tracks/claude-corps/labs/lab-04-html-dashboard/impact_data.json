@@ -1,0 +1,30 @@
+{
+  "organization": "Harborlight Community Pantry",
+  "period": "July – November 2026",
+  "headline": {
+    "net_donations_usd": 23990,
+    "completed_gifts": 45,
+    "unique_donors": 19,
+    "households_served": 2904,
+    "pounds_of_food": 87120,
+    "volunteer_hours": 1471,
+    "july_to_nov_demand_growth_pct": 48.5
+  },
+  "campaigns": [
+    { "name": "Winter Warmth", "gifts": 13, "amount_usd": 8885 },
+    { "name": "Back-to-School", "gifts": 8, "amount_usd": 7820 },
+    { "name": "General Fund", "gifts": 24, "amount_usd": 7285 }
+  ],
+  "neighborhoods": [
+    { "name": "Southside", "households": 1245, "pounds_food": 37350, "volunteer_hours": 622 },
+    { "name": "Harborview", "households": 994, "pounds_food": 29820, "volunteer_hours": 495 },
+    { "name": "Oakridge", "households": 665, "pounds_food": 19950, "volunteer_hours": 354 }
+  ],
+  "monthly_trend": [
+    { "month": "Jul 2026", "households": 482, "pounds_food": 14460 },
+    { "month": "Aug 2026", "households": 543, "pounds_food": 16290 },
+    { "month": "Sep 2026", "households": 544, "pounds_food": 16320 },
+    { "month": "Oct 2026", "households": 619, "pounds_food": 18570 },
+    { "month": "Nov 2026", "households": 716, "pounds_food": 21480 }
+  ]
+}

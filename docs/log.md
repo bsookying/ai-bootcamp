@@ -1,5 +1,8 @@
 # Directory Update Log
 
+## 2026-12-03
+* **Consolidated 4-Week Claude Corps Fellowship Sprint (`tracks/claude-corps/`)**: Merged the standalone beginner-friendly Claude Corps Cohort 3 hands-on lab curriculum into `ai-bootcamp` as a dedicated fast-track specialization—including 6 realistic nonprofit labs (*Harborlight Community Pantry* messy CSVs + pre-built `harborlight_pantry.db`), real-world *"Why You're Learning This"* context per week, `AGY_COACH_PROMPT.md`, `MENTOR_GUIDE.md`, `.github/ISSUE_TEMPLATE/4-week-progress-tracker.md`, `submissions/` `PROOF_OF_WORK.md` templates, Cohort 3 Application/Interview Kit, and `--claude-corps` scorecard support in `scripts/check_progress.py`.
+
 ## 2026-11-27
 * **Google AI Pro Clarity (No Separate Claude Code Needed)**: Clarified across `README.md`, `docs/00b-setup-and-glossary.md`, `docs/01-project-folders-and-okf.md`, and `AGENTS.md` that Google AI Pro users already get both Gemini and Claude Sonnet/Opus 5.5 inside Antigravity (updating Phase 1's handoff challenge to a **Gemini ↔ Claude Two-Model Handoff** inside Antigravity, keeping standalone Claude Code CLI optional).
 * **Day-1 Polish (Install Links + NotebookLM Touchpoint #2)**: Added exact Windows/Mac install links to `docs/00b-setup-and-glossary.md` and wired NotebookLM Touchpoint #2 (uploading personalized `docs/my-profile.md` + Phase 1 docs for a tailored Audio Overview commute podcast + running `check_progress.py` & `git push`) into the end of Phase 0 in `AGENTS.md`.

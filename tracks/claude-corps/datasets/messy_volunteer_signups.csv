@@ -1,0 +1,21 @@
+signup_id,full_name,email,phone,preferred_shift,signup_date,age_group,notes
+VOL-101,  Maya Lin ,MAYA.LIN@EXAMPLE.COM,(206) 555-0142,Saturday Morning,2026-10-01,Adult (18+),Has food handler card
+VOL-102,carlos rivera,carlos.r@example.com,206.555.0188,sat am,10/02/2026,Adult (18+),Bilingual Spanish
+VOL-103,Jordan Taylor,jtaylor@example.com,2065550199,Thursday Afternoon,2026-10-03,Adult (18+),Can lift 40 lbs
+VOL-104,Maya Lin,maya.lin@example.com,206-555-0142,Saturday Morning,2026-10-04,Adult (18+),Duplicate form submission
+VOL-105,Aisha Patel,aisha.p@example.com,206-555-0115,tuesday morning,Oct 5 2026,Adult (18+),Prefers intake desk
+VOL-106,Tyler Brooks,tbrooks.jr@example.com,206-555-0177,Saturday Morning,2026-10-06,Youth (Under 18),High school student - needs guardian waiver
+VOL-107,  SAMANTHA   COLE,scole@example.com,555-0163,Thursday Afternoon,2026-10-07,Adult (18+),Missing area code on phone
+VOL-108,Devon Washington,,206-555-0134,Tuesday Morning,2026-10-08,Adult (18+),No email provided - prefers text
+VOL-109,Hannah Kim,hkim@example.com,(206) 555-0121,,2026-10-09,Adult (18+),Forgot to pick a shift
+VOL-110,Luis Morales,lmorales@example.com,206-555-0155,Thurs PM,10-10-2026,Adult (18+),Has pickup truck for produce runs
+VOL-111,Rachel Green,rgreen@example.com,206-555-0190,Saturday Morning,2026-10-11,Adult (18+),
+VOL-112,Noah Bennett,nbennett@example.com,206-555-0108,Tue AM,2026-10-12,Adult (18+),
+VOL-113,Priya Sharma,psharma@example.com,206 555 0149,Saturday Morning,2026-10-13,Adult (18+),Returning volunteer
+VOL-114,Carlos Rivera,CARLOS.R@example.com,(206) 555-0188,Saturday Morning,2026-10-14,Adult (18+),Submitted again to confirm shift
+VOL-115,Chloe Vance,cvance@example.com,206-555-0166,Thursday Afternoon,2026-10-15,Youth (Under 18),16 years old - coming with Oakridge club
+VOL-116,Omar Hassan,ohassan@example.com,not provided,Tuesday Morning,2026-10-16,Adult (18+),Reach by email only
+VOL-117,Emily Chen,echen@example.com,206-555-0181,SAT MORNING,2026-10-17,Adult (18+),Allergic to latex gloves
+VOL-118,Marcus Grant,mgrant@example.com,206-555-0129,Anytime,2026-10-18,Adult (18+),Flexible - call if short-staffed
+VOL-119,Test User,test@test.com,123-456-7890,Saturday Morning,2026-10-19,Adult (18+),Staff testing the form - ignore
+VOL-120,Elena Gomez,egomez@example.com,206-555-0174,Thursday Afternoon,2026-10-20,Adult (18+),Bilingual Spanish

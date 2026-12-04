@@ -227,6 +227,35 @@ def check_phase_3() -> list[tuple[bool, str, str]]:
     ]
 
 
+def check_claude_corps_sprint() -> list[tuple[bool, str, str]]:
+    """Verify completed PROOF_OF_WORK.md files across the 4-Week Claude Corps Sprint."""
+    sub_root = ROOT / "tracks" / "claude-corps" / "submissions"
+    milestones = [
+        ("week-1-certs-and-lab-01", "Week 1: Anthropic Academy certs + Lab 1 Inbox Triage Audit"),
+        ("week-2-lab-02-sql", "Week 2: Lab 2 SQL Board Insights & Grant Impact Brief"),
+        ("week-2-lab-03-python", "Week 2: Lab 3 Python Volunteer Cleaner (Colab)"),
+        ("week-3-lab-04-dashboard", "Week 3: Lab 4 Live Nonprofit Impact Dashboard (GitHub Pages)"),
+        ("week-3-lab-05-automation", "Week 3: Lab 5 No-Code Automation & Staff How-To Guide"),
+        ("week-4-lab-06-and-application", "Week 4: Lab 6 Mock Take-Home + Cohort 3 Application"),
+    ]
+    placeholders = ("[Your answer]", "[YYYY-MM-DD]", "[___]", "[your-username]")
+    results: list[tuple[bool, str, str]] = []
+    for folder, label in milestones:
+        proof = sub_root / folder / "PROOF_OF_WORK.md"
+        ok = False
+        if proof.is_file():
+            text = proof.read_text(encoding="utf-8", errors="ignore")
+            ok = not any(marker in text for marker in placeholders)
+        results.append(
+            (
+                ok,
+                label,
+                f"Complete and fill in tracks/claude-corps/submissions/{folder}/PROOF_OF_WORK.md (remove template brackets).",
+            )
+        )
+    return results
+
+
 def print_section(title: str, checks: list[tuple[bool, str, str]]) -> tuple[int, int, str | None]:
     passed = sum(1 for ok, _, _ in checks if ok)
     total = len(checks)
@@ -251,13 +280,22 @@ def main() -> int:
     print(f"\n=== Security Check (.env Hygiene) ===")
     print(f"  {sec_icon} {sec_msg}")
 
-    sections = [
-        ("Day 0: First-Time Setup & Portability", check_day_0_setup()),
-        ("Phase 0: Career Track & Profile", check_phase_0()),
-        ("Phase 1: Folders, OKF, NotebookLM & Two-Tool Handoff", check_phase_1()),
-        ("Phase 2: First Agent, MCP & Production Trio", check_phase_2()),
-        ("Phase 3: Portfolio Factory & Demo Packaging", check_phase_3()),
-    ]
+    claude_corps_only = "--claude-corps" in sys.argv
+
+    if claude_corps_only:
+        sections = [
+            ("Day 0: First-Time Setup & Portability", check_day_0_setup()),
+            ("4-Week Claude Corps Fellowship Sprint", check_claude_corps_sprint()),
+        ]
+    else:
+        sections = [
+            ("Day 0: First-Time Setup & Portability", check_day_0_setup()),
+            ("Phase 0: Career Track & Profile", check_phase_0()),
+            ("Phase 1: Folders, OKF, NotebookLM & Two-Tool Handoff", check_phase_1()),
+            ("Phase 2: First Agent, MCP & Production Trio", check_phase_2()),
+            ("Phase 3: Portfolio Factory & Demo Packaging", check_phase_3()),
+            ("Fast Track (Optional): 4-Week Claude Corps Sprint", check_claude_corps_sprint()),
+        ]
 
     total_passed = 0
     total_checks = 0

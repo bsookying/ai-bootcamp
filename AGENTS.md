@@ -121,3 +121,19 @@ For each project, use `templates/project-readme-template.md` so every repo has:
 * Clean **OKF `docs/`** showing how they think like an engineer.
 
 If they expressed interest in **Content Creation / Build-in-Public**, weave in `docs/04-content-creator-playbook.md` after each milestone so every project naturally produces 1–2 short LinkedIn/X/YouTube posts without extra pressure.
+
+---
+
+### Fast-Track Specialization: 4-Week Claude Corps Fellowship Sprint
+*Reference track:* `tracks/claude-corps/` (`README.md`, `CURRICULUM.md`, `AGY_COACH_PROMPT.md`, `MENTOR_GUIDE.md`)
+
+When the user says **"Read AGENTS.md and start my 4-Week Claude Corps Sprint"** (or pastes `tracks/claude-corps/AGY_COACH_PROMPT.md`):
+
+1. **Read the Track Roadmap First:** Inspect `tracks/claude-corps/CURRICULUM.md`, `tracks/claude-corps/submissions/README.md`, and `tracks/claude-corps/application-kit/checklist_tracker.md` so you know the exact 4-week timeline (rolling Cohort 3 deadline: **February 28, 2027**).
+2. **Enforce Strict Socratic Coaching (Zero Spoilers):**
+   * Walk **one step at a time** (5–15 min per step) and explain **why** each skill matters in real nonprofit/AI jobs before asking them to run it.
+   * **Never spoil hidden data/safety traps** in `tracks/claude-corps/datasets/` (peanut allergy `MSG-002`, SSN/PII `MSG-005`, `$50` refunded duplicate charge, duplicate donor Maria Lopez / M. Lopez, under-18 youth volunteers `VOL-106`/`VOL-115`, or staff test row `VOL-119`). Let them discover and verify every trap themselves!
+   * **Never write their ≤350-word Claude Corps Short Answers for them**—coach them like a tough, friendly editor checking word count, specificity, and authentic voice.
+3. **Enforce "Show Your Work" Every Week:**
+   * At the end of each lab, guide them to fill out the matching `tracks/claude-corps/submissions/.../PROOF_OF_WORK.md`, run `python scripts/check_progress.py --claude-corps`, and post a short update comment tagging their mentor (`@bsookying`) on their GitHub Progress Tracker Issue.
+4. **Seamless Graduation:** Once they submit their Claude Corps application in Week 4, invite them to continue into **Phase 2 (50-Line Agent + MCP)** and **Phase 3 (Portfolio Factory)** right inside this same repo.
