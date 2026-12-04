@@ -1,20 +1,23 @@
-# AI Agent Builder Bootcamp
+# AI Agent Builder Bootcamp *(Featuring Happy Cooper's Road to Claude Corps)*
 
-## Start Here (~2 min): Watch & Listen to the Voice Overview First
+## Start Here (~2 min): Watch Episode 0 — Happy Cooper's Road to Claude Corps
 
-Before reading or clicking anything else, hit play on our **1-minute 47-second Voice Overview** to hear the big picture in plain English:
+Before reading or clicking anything else, hit play on our **2-minute 23-second Episode 0 Trailer** to hear **Happy Cooper's** story and see how this free bootcamp works:
 
-[![Watch the 2-Minute AI Agent Builder Bootcamp Overview](./assets/start-here-video-cover.png)](https://youtu.be/lAUQLlpouUo)
+[![Watch Episode 0 — Happy Cooper's Road to Claude Corps](./assets/start-here-video-cover.png)](https://youtu.be/lAUQLlpouUo)
 
-* **Watch on YouTube (1-Click):** **[AI Agent Builder Bootcamp — 2-Minute Start Here Overview](https://youtu.be/lAUQLlpouUo)** *(~2 min)*
-* **Offline Audio Backup:** [`Build_AI_Agents_with_a_Terminal_Coach.m4a`](./Build_AI_Agents_with_a_Terminal_Coach.m4a)
-* **Why start here?** In under 2 minutes, you'll hear exactly what this bootcamp is, why it's built around a personal AI coach, and how it helps you go from curious beginner to shipping real AI agents.
+* **Watch on YouTube (1-Click):** **[Episode 0: Road to Claude Corps — Breaking Into AI by Doing](https://youtu.be/lAUQLlpouUo)** *(2:23 — replace link once new Ep 0 upload is live)*
+* **Offline Audio Backup (Updated Ep 0):** [`Build_AI_Agents_with_a_Terminal_Coach.m4a`](./Build_AI_Agents_with_a_Terminal_Coach.m4a)
+* **Series Summary:** [`tracks/claude-corps/video-series/SERIES_SUMMARY.md`](./tracks/claude-corps/video-series/SERIES_SUMMARY.md)
+* **Why start here?** In just over 2 minutes, you'll hear why Happy Cooper is learning AI **by doing in public** for Anthropic & CodePath's **Claude Corps** fellowship—and how you can clone this exact repo to build right alongside him.
 
 ---
 
-Welcome! This repository is a **self-paced, AI-coached bootcamp** designed to take you from *"I know what LLMs and agents can do"* to **building real AI agents and shipping a portfolio that gets noticed**—whether you're aiming for a **full-time job**, **freelance clients**, or **building an audience as a content creator**.
+Welcome! This repository is a **self-paced, AI-coached bootcamp** designed to take you from *"I've been messing around with AI and love it"* to **shipping real, verifiable AI work**—whether you're aiming for:
+1. **The 4-Week Claude Corps Fellowship Sprint ([`tracks/claude-corps/`](./tracks/claude-corps/README.md)):** 100% free, zero-install hands-on prep for Anthropic & CodePath's **$85,000/year paid nonprofit AI fellowship** (Cohort 3 rolling deadline: **February 28, 2027**).
+2. **The General AI Agent Builder Track (Phases 0–3):** Build a 50-line agent from scratch, connect **MCP (Model Context Protocol)** tools, add evals & guardrails, and ship a 3-project portfolio for a **full-time job**, **freelancing**, or **content creation**.
 
-You don't need a computer science degree or prior terminal experience. You just need curiosity, this repository, and **Antigravity** (if you're on **Google AI Pro**, you already have **both Gemini and Claude models** built right in—no separate Claude subscription needed!).
+You don't need a computer science degree or prior coding experience. You just need curiosity, this repository, and **Antigravity** (if you're on **Google AI Pro**, you already have **both Gemini and Claude models** built right in—no separate Claude subscription needed!).
 
 ---
 
@@ -47,11 +50,18 @@ Before you paste anything, here is **what this prompt does** and **what you shou
 * **What it does:** It tells Antigravity (or Claude Code) to read our coaching manual (`AGENTS.md`) and switch into **Bootcamp Coach Mode**—plain English, high context, zero jargon.
 * **Expected result:** Your AI coach will greet you, briefly explain the main AI career lanes (**Full-Time Job Stability**, **Freelancing**, **Content Creation**, or **Hybrid**), and ask you **1–2 simple questions at a time** (never a giant intimidating survey). By the end of a relaxed 5-minute chat, it will automatically create your personalized plan in `docs/my-profile.md` and walk you smoothly into Phase 1.
 
-Now go ahead and **copy and paste this exact prompt** into the chat:
+Now go ahead and **copy and paste the kickoff prompt for your track** into the chat:
 
-```text
-Read AGENTS.md and start my AI Bootcamp from Phase 0.
-```
+* **Option A — 4-Week Claude Corps Fellowship Sprint (Complete Beginners / Follow Happy Cooper):**
+  ```text
+  Read AGENTS.md and start my 4-Week Claude Corps Sprint.
+  ```
+  *(Want to track your progress with a mentor? Open the **"4-Week Claude Corps Progress & Show-Your-Work Tracker"** Issue on GitHub — see [`tracks/claude-corps/submissions/README.md`](./tracks/claude-corps/submissions/README.md) and [`MENTOR_GUIDE.md`](./tracks/claude-corps/MENTOR_GUIDE.md).)*
+
+* **Option B — General AI Agent Builder Bootcamp (Phases 0–3):**
+  ```text
+  Read AGENTS.md and start my AI Bootcamp from Phase 0.
+  ```
 
 ---
 
