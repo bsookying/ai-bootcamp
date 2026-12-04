@@ -4,9 +4,9 @@
 
 Before reading or clicking anything else, hit play on our **2-minute 23-second Episode 0 Trailer** to hear **Happy Cooper's** story and see how this free bootcamp works:
 
-[![Watch Episode 0 — Happy Cooper's Road to Claude Corps](./assets/start-here-video-cover.png)](https://youtu.be/lAUQLlpouUo)
+[![Watch Episode 0 — Happy Cooper's Road to Claude Corps](./assets/start-here-video-cover.png)](https://youtu.be/ZfLDyhbuYAY)
 
-* **Watch on YouTube (1-Click):** **[Episode 0: Road to Claude Corps — Breaking Into AI by Doing](https://youtu.be/lAUQLlpouUo)** *(2:23 — replace link once new Ep 0 upload is live)*
+* **Watch on YouTube (1-Click):** **[Episode 0: Road to Claude Corps — Breaking Into AI by Doing](https://youtu.be/ZfLDyhbuYAY)** *(2:23)*
 * **Offline Audio Backup (Updated Ep 0):** [`Build_AI_Agents_with_a_Terminal_Coach.m4a`](./Build_AI_Agents_with_a_Terminal_Coach.m4a)
 * **Series Summary:** [`tracks/claude-corps/video-series/SERIES_SUMMARY.md`](./tracks/claude-corps/video-series/SERIES_SUMMARY.md)
 * **Why start here?** In just over 2 minutes, you'll hear why Happy Cooper is learning AI **by doing in public** for Anthropic & CodePath's **Claude Corps** fellowship—and how you can clone this exact repo to build right alongside him.
