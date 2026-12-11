@@ -1,6 +1,9 @@
 # Lab 3: Cleaning Messy Volunteer Signups with Python (Google Colab)
 
-**Week 2 · Time: ~3.5 hours · Tools: Free Google Colab + Claude Free (Zero Local Install)**
+**Week 2 · Time: ~3.5 hours · Tools: Free Google Colab + Claude Free / Antigravity (Zero Local Install)**
+
+[![Open Starter in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bsookying/ai-bootcamp/blob/main/tracks/claude-corps/labs/lab-03-python-data-cleaner/lab03_starter.ipynb) **Starter Notebook** *(zero file upload — pulls the CSV straight from GitHub!)*  
+[![Open Solution in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bsookying/ai-bootcamp/blob/main/tracks/claude-corps/labs/lab-03-python-data-cleaner/lab03_solution.ipynb) **Verified Solution Notebook** *(peek only after trying it yourself!)*
 
 ## Why This Lab Matters for Claude Corps
 Nonprofits live in messy CSV spreadsheets. Being able to open **Google Colab** (free in your browser), pair-program a short Python script with Claude, and turn a messy file into a clean sheet + a **"needs human review"** list is a superpower—and one of the most common tasks in AI fellowships and technical take-homes.
